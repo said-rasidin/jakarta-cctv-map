@@ -2053,6 +2053,26 @@
       ],
       "sourceName": "Kuningan Timur 004",
       "roadName": "Jl. H.R. Rasuna Said"
+    },
+    {
+      "id": "700047",
+      "name": "Gelora 009",
+      "normalizedName": "gelora 009",
+      "district": "Tanah Abang",
+      "areaCode": null,
+      "agency": "Bali Tower",
+      "provider": "Bali Tower",
+      "address": "Jl. Pintu Gelora 1, samping fX",
+      "catalogSource": "jakarta-public",
+      "coordinates": { "lat": -6.22498908025149, "lng": 106.80476222104649, "source": "manual" },
+      "searchText": "700047 gelora 009 gelora 004 jl pintu gelora 1 samping fx tanah abang bali tower cctv 2 cctv 3 cctv 4",
+      "channels": [
+        { "id": "700047-cctv-2", "label": "CCTV-2", "embedUrl": "https://cctv-jsc.balitower.co.id:8011/Gelora-004-700047_2/embed.html?proto=hls", "sourceUrl": "https://cctv-jsc.balitower.co.id:8011/Gelora-004-700047_2/embed.html?proto=hls", "playback": { "kind": "hls", "url": "https://cctv-jsc.balitower.co.id:8011/Gelora-004-700047_2/index.m3u8", "embedUrl": "https://cctv-jsc.balitower.co.id:8011/Gelora-004-700047_2/embed.html?proto=hls", "corsCapture": "unknown", "checkedAt": null, "aiEligible": true }, "coordinates": { "lat": -6.22498908025149, "lng": 106.80476222104649, "source": "manual" }, "roadName": "Jl. Pintu Gelora 1" },
+        { "id": "700047-cctv-3", "label": "CCTV-3", "embedUrl": "https://cctv-jsc.balitower.co.id:8011/Gelora-004-700047_3/embed.html?proto=hls", "sourceUrl": "https://cctv-jsc.balitower.co.id:8011/Gelora-004-700047_3/embed.html?proto=hls", "playback": { "kind": "hls", "url": "https://cctv-jsc.balitower.co.id:8011/Gelora-004-700047_3/index.m3u8", "embedUrl": "https://cctv-jsc.balitower.co.id:8011/Gelora-004-700047_3/embed.html?proto=hls", "corsCapture": "unknown", "checkedAt": null, "aiEligible": true }, "coordinates": { "lat": -6.22498908025149, "lng": 106.80476222104649, "source": "manual" }, "roadName": "Jl. Pintu Gelora 1" },
+        { "id": "700047-cctv-4", "label": "CCTV-4", "embedUrl": "https://cctv-jsc.balitower.co.id:8011/Gelora-004-700047_4/embed.html?proto=hls", "sourceUrl": "https://cctv-jsc.balitower.co.id:8011/Gelora-004-700047_4/embed.html?proto=hls", "playback": { "kind": "hls", "url": "https://cctv-jsc.balitower.co.id:8011/Gelora-004-700047_4/index.m3u8", "embedUrl": "https://cctv-jsc.balitower.co.id:8011/Gelora-004-700047_4/embed.html?proto=hls", "corsCapture": "unknown", "checkedAt": null, "aiEligible": true }, "coordinates": { "lat": -6.22498908025149, "lng": 106.80476222104649, "source": "manual" }, "roadName": "Jl. Pintu Gelora 1" }
+      ],
+      "sourceName": "Gelora 004",
+      "roadName": "Jl. Pintu Gelora 1"
     }
   ]
 }
