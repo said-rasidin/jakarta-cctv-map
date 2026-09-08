@@ -4,8 +4,38 @@ import {
   emptyWorkspace,
   moveChannel,
   readWorkspace,
+  readLibrary,
 } from "./workspace";
 describe("monitor selections", () => {
+  it("restores independent layouts and sync modes without accepting corrupt entries", () => {
+    const layouts = [
+      {
+        id: "a",
+        workspace: {
+          ...emptyWorkspace,
+          name: "Parman",
+          channelIds: ["a", "b"],
+          mode: "live",
+        },
+      },
+      {
+        id: "b",
+        workspace: {
+          ...emptyWorkspace,
+          name: "Thamrin",
+          channelIds: ["b", "a"],
+        },
+      },
+    ];
+    const restored = readLibrary(
+      JSON.stringify([...layouts, { id: "bad", workspace: {} }, layouts[0]]),
+    );
+    expect(restored).toHaveLength(2);
+    expect(restored[0].workspace.mode).toBe("live");
+    expect(restored[1].workspace.mode).toBe("aligned");
+    expect(restored[1].workspace.channelIds).toEqual(["b", "a"]);
+    expect(readLibrary("broken")).toEqual([]);
+  });
   it("selects channels independently and rejects duplicates", () => {
     const first = addChannel(emptyWorkspace, "site-cctv-01");
     expect(addChannel(first, "site-cctv-01")).toBe(first);

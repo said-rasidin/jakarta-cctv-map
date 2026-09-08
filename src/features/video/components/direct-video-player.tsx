@@ -1,6 +1,8 @@
 "use client";
 import { useEffect, useRef, useState } from "react";
 import type Hls from "hls.js";
+export type PlaybackState =
+  "connecting" | "playing" | "buffering" | "paused" | "error";
 import type { CameraPlayback } from "@/domain/cameras/types";
 import {
   mediaTimeFor,
@@ -16,6 +18,8 @@ export function DirectVideoPlayer({
   onFallback,
   onController,
   monitoring = false,
+  poster,
+  onStateChange,
 }: {
   playback: CameraPlayback;
   title: string;
@@ -24,6 +28,8 @@ export function DirectVideoPlayer({
   onFallback: (message: string) => void;
   onController?: (controller: PlayerController | null) => void;
   monitoring?: boolean;
+  poster?: string | null;
+  onStateChange?: (state: PlaybackState) => void;
 }) {
   const ref = useRef<HTMLVideoElement>(null);
   const [message, setMessage] = useState("Menghubungkan ke siaran…");
@@ -37,11 +43,13 @@ export function DirectVideoPlayer({
     const ready = () => {
       window.clearTimeout(timeout);
       setMessage("");
+      onStateChange?.("playing");
       onVideoChange(video);
     };
     const failed = (reason = "HLS gagal diputar") => {
       if (cancelled || failedOnce) return;
       failedOnce = true;
+      onStateChange?.("error");
       window.clearTimeout(timeout);
       onController?.(null);
       onVideoChange(null);
@@ -95,7 +103,7 @@ export function DirectVideoPlayer({
         aligned = value;
         if (hls) {
           hls.config.maxLiveSyncPlaybackRate = 1;
-          hls.config.liveMaxLatencyDurationCount = value ? Infinity : 6;
+          hls.config.liveMaxLatencyDurationCount = value ? Infinity : 4;
         }
         if (!value) video.playbackRate = 1;
       },
@@ -115,12 +123,16 @@ export function DirectVideoPlayer({
       15000,
     );
     const mediaError = () => failed("Video HLS gagal diputar");
+    const waiting = () => onStateChange?.("buffering");
+    const paused = () => onStateChange?.("paused");
     const play = () =>
       void video.play().catch(() => {
         if (!cancelled) setMessage("Tekan putar untuk memulai siaran");
       });
     video.addEventListener("playing", ready);
     video.addEventListener("error", mediaError);
+    video.addEventListener("waiting", waiting);
+    video.addEventListener("pause", paused);
     void import("hls.js")
       .then(({ default: Hls }) => {
         if (cancelled) return;
@@ -132,12 +144,12 @@ export function DirectVideoPlayer({
             enableWorker: true,
             lowLatencyMode: true,
             capLevelToPlayerSize: monitoring,
-            backBufferLength: monitoring ? 12 : 0,
-            maxBufferLength: 8,
-            maxMaxBufferLength: 12,
-            maxBufferSize: 12 * 1024 * 1024,
+            backBufferLength: monitoring ? 8 : 0,
+            maxBufferLength: 6,
+            maxMaxBufferLength: 8,
+            maxBufferSize: 8 * 1024 * 1024,
             liveSyncDurationCount: 2,
-            liveMaxLatencyDurationCount: 6,
+            liveMaxLatencyDurationCount: 4,
             maxLiveSyncPlaybackRate: 1,
           });
           hls.on(Hls.Events.MEDIA_ATTACHED, () =>
@@ -160,6 +172,8 @@ export function DirectVideoPlayer({
       onController?.(null);
       video.removeEventListener("playing", ready);
       video.removeEventListener("error", mediaError);
+      video.removeEventListener("waiting", waiting);
+      video.removeEventListener("pause", paused);
       onVideoChange(null);
       hls?.destroy();
       video.pause();
@@ -173,17 +187,20 @@ export function DirectVideoPlayer({
     onFallback,
     monitoring,
     onController,
+    onStateChange,
   ]);
   return (
     <>
       <video
         ref={ref}
         title={title}
-        className="h-full w-full object-contain"
+        className="absolute inset-0 h-full w-full object-contain object-center"
         muted
         playsInline
         controls
         crossOrigin="anonymous"
+        poster={poster ?? undefined}
+        preload="auto"
       />
       {message && (
         <div className="pointer-events-none absolute inset-0 grid place-items-center bg-black/35 p-3 text-center text-sm text-slate-200">

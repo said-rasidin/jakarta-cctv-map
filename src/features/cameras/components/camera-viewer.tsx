@@ -3,10 +3,19 @@
 
 import * as Dialog from "@radix-ui/react-dialog";
 import * as Tabs from "@radix-ui/react-tabs";
-import { ExternalLink, Maximize2, RefreshCw, X } from "lucide-react";
+import {
+  ExternalLink,
+  LayoutGrid,
+  Maximize2,
+  RefreshCw,
+  X,
+} from "lucide-react";
 import { useCallback, useEffect, useState } from "react";
 import { DetectionOverlay } from "@/features/detection/components/detection-overlay";
 import { DirectVideoPlayer } from "@/features/video/components/direct-video-player";
+import { StreamStatusSignal } from "@/features/video/components/stream-status-signal";
+import { CameraPreview } from "@/features/monitoring/camera-preview";
+import { cameraPreviewUrl } from "@/features/monitoring/preview";
 import type { CameraSite, StreamHealth } from "@/domain/cameras/types";
 
 const AI_FEATURE_ENABLED = process.env.NEXT_PUBLIC_ENABLE_CCTV_AI === "true";
@@ -42,6 +51,7 @@ export function CameraViewer({
     site?.channels[0];
   const hasStream = Boolean(active?.embedUrl);
   const playback = active?.playback;
+  const previewUrl = cameraPreviewUrl(playback?.url ?? active?.embedUrl);
 
   useEffect(() => {
     if (!open || !site) return;
@@ -64,23 +74,16 @@ export function CameraViewer({
     setFallbackReason("");
     setVideo(null);
     const controller = new AbortController();
-    const timer = window.setTimeout(
-      () =>
-        setLoadState((value) => (value === "loading" ? "unavailable" : value)),
-      12000,
-    );
     fetch(`/api/stream-health?channelId=${encodeURIComponent(active.id)}`, {
       signal: controller.signal,
     })
       .then((response) => response.json())
       .then((body: { status: StreamHealth }) => {
         setHealth(body.status);
-        if (body.status === "unavailable") setLoadState("unavailable");
       })
       .catch(() => undefined);
     return () => {
       controller.abort();
-      window.clearTimeout(timer);
     };
   }, [open, active, reloadKey]);
 
@@ -88,6 +91,19 @@ export function CameraViewer({
     setVideo(element);
     if (element) setLoadState("loaded");
   }, []);
+  useEffect(() => {
+    if (!video) return;
+    const waiting = () => setLoadState("loading");
+    const playing = () => setLoadState("loaded");
+    video.addEventListener("waiting", waiting);
+    video.addEventListener("pause", waiting);
+    video.addEventListener("playing", playing);
+    return () => {
+      video.removeEventListener("waiting", waiting);
+      video.removeEventListener("pause", waiting);
+      video.removeEventListener("playing", playing);
+    };
+  }, [video]);
   const handleFallback = useCallback((message: string) => {
     setFallbackReason(message);
     setFallback(true);
@@ -158,6 +174,14 @@ export function CameraViewer({
               id="camera-frame"
               className="relative aspect-video overflow-hidden rounded-xl bg-black"
             >
+              {loadState === "loading" && !video && previewUrl && (
+                <div className="pointer-events-none absolute inset-0">
+                  <CameraPreview
+                    url={previewUrl}
+                    title={`${site.name} ${active.label}`}
+                  />
+                </div>
+              )}
               {showDirect && playback && (
                 <DirectVideoPlayer
                   key={`${active.id}-${reloadKey}`}
@@ -166,6 +190,7 @@ export function CameraViewer({
                   reloadKey={reloadKey}
                   onVideoChange={handleVideo}
                   onFallback={handleFallback}
+                  poster={previewUrl}
                 />
               )}
               {showIframe && (
@@ -213,11 +238,29 @@ export function CameraViewer({
           {showDirect && AI_FEATURE_ENABLED && (
             <div ref={setDetectionControlsElement} className="mt-3" />
           )}
-          <p className="mt-3 text-xs text-slate-500">
-            {fallbackReason ||
-              (hasStream
-                ? `Status koneksi: ${health === "available" ? "tersedia" : health === "unavailable" ? "tidak tersedia" : "belum dapat dipastikan"}`
-                : "Status koneksi: tidak ada URL Bali Tower yang terverifikasi.")}
+          <p
+            className="mt-3 text-xs text-slate-500"
+            title={`Pemeriksaan sumber: ${health}`}
+          >
+            <StreamStatusSignal
+              state={
+                loadState === "loaded" && showDirect
+                  ? "live"
+                  : loadState === "unavailable"
+                    ? "offline"
+                    : "connecting"
+              }
+              label={
+                loadState === "loaded" && showDirect
+                  ? "Siaran aktif"
+                  : showIframe
+                    ? "Pemutar sumber terbuka · status belum terverifikasi"
+                    : loadState === "unavailable"
+                      ? "Siaran tidak tersedia"
+                      : "Menghubungkan ke siaran"
+              }
+            />
+            {fallbackReason && <span className="ml-2">{fallbackReason}</span>}
           </p>
           {showDirect && AI_FEATURE_ENABLED && (
             <p className="mt-1 text-xs text-slate-500">
@@ -234,8 +277,9 @@ export function CameraViewer({
                   monitorIds.length >= 12
                 }
                 onClick={() => onAddToMonitor(active.id)}
-                className="min-h-11 rounded-lg bg-sky-600 px-3 text-sm text-white disabled:opacity-50"
+                className="inline-flex min-h-11 items-center gap-2 rounded-lg bg-sky-600 px-3 text-sm text-white disabled:opacity-50"
               >
+                <LayoutGrid size={16} aria-hidden="true" />
                 {monitorIds.includes(active.id)
                   ? "Sudah ditambahkan ke monitor"
                   : `Tambah ${active.label} ke monitor`}

@@ -52,7 +52,7 @@ try {
     .toBe(true);
   await expect(page.locator("video, iframe")).toHaveCount(0);
   await page
-    .getByRole("button", { name: "Atur utara → selatan", exact: true })
+    .getByRole("button", { name: "Utara ke selatan", exact: true })
     .click();
   await expect(
     page.getByText("Utara → selatan", { exact: true }),
@@ -79,6 +79,8 @@ try {
   await page.mouse.move(from.x + from.width / 2, from.y + from.height / 2);
   await page.mouse.down();
   await page.mouse.move(to.x + 30, to.y + 30, { steps: 12 });
+  await expect(page.locator('[data-dragging="true"]')).toHaveCount(1);
+  await expect(page.locator(".fixed.z-\\[100\\]")).toHaveCount(1);
   await page.mouse.up();
   await expect(tiles.nth(1)).toHaveAttribute("data-camera-id", sourceId);
   await expect(page.getByText(/Kamera 1 dipindah ke posisi 2/)).toBeVisible();
@@ -91,7 +93,7 @@ try {
   await page.screenshot({ path: "out/monitor-ux-desktop.png", fullPage: true });
   await page.setViewportSize({ width: 390, height: 844 });
   await expect(tiles.locator("img")).toHaveCount(2);
-  await page.getByRole("button", { name: "Selesai mengatur" }).click();
+  await page.getByRole("button", { name: "Selesai", exact: true }).click();
   await tiles.first().scrollIntoViewIfNeeded();
   await page.screenshot({ path: "out/monitor-ux-mobile.png", fullPage: true });
   // Touch pointer path uses the same handle without relying on unsupported native HTML drag on mobile.
@@ -128,9 +130,60 @@ try {
   ).toBeVisible();
   if (streams !== 0)
     throw new Error(`Unexpected media requests before Start: ${streams}`);
+  await page.getByLabel("Nama susunan", { exact: true }).fill("Parman A");
+  await page
+    .getByRole("button", { name: "Simpan susunan", exact: true })
+    .click();
+  const firstId = await page.getByLabel("Susunan tersimpan").inputValue();
+  await page.getByLabel("Nama susunan", { exact: true }).fill("Parman B");
+  await page.getByLabel("Mode waktu", { exact: true }).selectOption("live");
+  await page
+    .getByRole("button", { name: "Simpan sebagai baru", exact: true })
+    .click();
+  const secondId = await page.getByLabel("Susunan tersimpan").inputValue();
+  expect(secondId).not.toBe(firstId);
+  await page.getByLabel("Susunan tersimpan").selectOption(firstId);
+  await expect(page.getByLabel("Nama susunan", { exact: true })).toHaveValue(
+    "Parman A",
+  );
+  await expect(page.getByLabel("Mode waktu", { exact: true })).toHaveValue(
+    "aligned",
+  );
+  await page.getByLabel("Nama susunan", { exact: true }).fill("Unsaved");
+  page.once("dialog", (dialog) => dialog.dismiss());
+  await page.getByLabel("Susunan tersimpan").selectOption(secondId);
+  await expect(page.getByLabel("Nama susunan", { exact: true })).toHaveValue(
+    "Unsaved",
+  );
+  page.once("dialog", (dialog) => dialog.accept());
+  await page.getByLabel("Susunan tersimpan").selectOption(secondId);
+  await page.reload();
+  await page.setViewportSize({ width: 1440, height: 1100 });
+  await page
+    .getByRole("button", { name: "Buka monitor (4)", exact: true })
+    .first()
+    .click();
+  await expect(
+    page.getByLabel("Susunan tersimpan").locator("option"),
+  ).toHaveCount(3);
+  await page.getByLabel("Susunan tersimpan").selectOption(secondId);
+  await page.getByRole("button", { name: "Atur", exact: true }).click();
+  await expect(page.getByLabel("Nama susunan", { exact: true })).toHaveValue(
+    "Parman B",
+  );
+  await expect(page.getByLabel("Mode waktu", { exact: true })).toHaveValue(
+    "live",
+  );
+  page.once("dialog", (dialog) => dialog.accept());
+  await page
+    .getByRole("button", { name: "Hapus susunan", exact: true })
+    .click();
+  await expect(
+    page.getByLabel("Susunan tersimpan").locator("option"),
+  ).toHaveCount(2);
   expect(errors).toEqual([]);
   console.log(
-    `PASS: ${previews} snapshot requests, no streams; preview/error UI, actual reverse direction, mouse drag, keyboard reorder, simulated touch, mobile preview limit.`,
+    `PASS: ${previews} snapshot requests; drag overlay, mouse/keyboard/touch reorder, mobile previews, multiple saves, sync-mode restore, unsaved-change protection, reload and deletion.`,
   );
 } finally {
   await browser.close();

@@ -4,8 +4,12 @@ import {
   ChevronDown,
   ChevronUp,
   Crosshair,
+  LayoutGrid,
   MapPin,
+  Plus,
+  RotateCcw,
   Search,
+  SlidersHorizontal,
   Video,
   X,
 } from "lucide-react";
@@ -130,9 +134,10 @@ export default function CameraExplorer({
             setViewerOpen(false);
             setMonitorOpen(true);
           }}
-          className="mb-3 min-h-11 w-full rounded-xl bg-sky-600 px-3 text-sm font-semibold text-white"
+          className="mb-3 inline-flex min-h-11 w-full items-center justify-center gap-2 rounded-xl bg-sky-600 px-3 text-sm font-semibold text-white"
         >
-          Buka monitor ({monitor.workspace.channelIds.length})
+          <LayoutGrid size={17} aria-hidden="true" /> Buka monitor (
+          {monitor.workspace.channelIds.length})
         </button>
         <label className="relative block">
           <span className="sr-only">Cari jalan, wilayah, atau ID CCTV</span>
@@ -161,8 +166,9 @@ export default function CameraExplorer({
           aria-expanded={filtersOpen}
           aria-controls="camera-filters"
           onClick={() => setFiltersOpen((value) => !value)}
-          className="mt-2 min-h-11 w-full rounded-lg border border-slate-700 text-sm text-sky-200 md:hidden"
+          className="mt-2 inline-flex min-h-11 w-full items-center justify-center gap-2 rounded-lg border border-slate-700 text-sm text-sky-200 md:hidden"
         >
+          <SlidersHorizontal size={16} aria-hidden="true" />
           {filtersOpen
             ? "Sembunyikan filter & daftar"
             : `Tampilkan filter & daftar · ${ordered.length} lokasi / ${visibleChannels} CCTV`}
@@ -231,9 +237,9 @@ export default function CameraExplorer({
               locationFilter !== "all") && (
               <button
                 onClick={resetFilters}
-                className="text-xs text-sky-300 hover:text-sky-200"
+                className="inline-flex items-center gap-1 text-xs text-sky-300 hover:text-sky-200"
               >
-                Reset filter
+                <RotateCcw size={13} aria-hidden="true" /> Reset filter
               </button>
             )}
           </div>
@@ -298,8 +304,11 @@ export default function CameraExplorer({
                                 !channel.embedUrl
                               }
                               onClick={() => monitor.add(channel.id)}
-                              className="min-h-11 rounded-lg border border-slate-600 px-2 text-xs text-sky-200 disabled:opacity-50"
+                              className="inline-flex min-h-11 items-center gap-1 rounded-lg border border-slate-600 px-2 text-xs text-sky-200 disabled:opacity-50"
                             >
+                              {!monitor.workspace.channelIds.includes(
+                                channel.id,
+                              ) && <Plus size={14} aria-hidden="true" />}
                               {channel.label} ·{" "}
                               {monitor.workspace.channelIds.includes(channel.id)
                                 ? "Ditambahkan"
@@ -374,20 +383,22 @@ export default function CameraExplorer({
               setViewerOpen(false);
               setMonitorOpen(true);
             }}
-            className="min-h-11 rounded-lg bg-sky-500 px-4 text-sm font-semibold text-slate-950"
+            className="inline-flex min-h-11 items-center justify-center gap-2 rounded-lg bg-sky-500 px-4 text-sm font-semibold text-slate-950"
           >
-            Buka monitor ({monitor.workspace.channelIds.length})
+            <LayoutGrid size={17} aria-hidden="true" /> Buka monitor (
+            {monitor.workspace.channelIds.length})
           </button>
         </div>
       )}
       {monitorOpen && (
         <MonitorWorkspace
+          library={monitor}
           streamHealth={streamHealth}
           sites={dataset.sites}
           workspace={monitor.workspace}
           onChange={monitor.setWorkspace}
           onClose={() => setMonitorOpen(false)}
-          onSave={monitor.save}
+          onSave={() => monitor.save()}
           notice={monitor.notice}
         />
       )}

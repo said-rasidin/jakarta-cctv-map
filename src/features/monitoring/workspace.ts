@@ -5,6 +5,7 @@ export type Workspace = {
   name: string;
   channelIds: string[];
   layout: 2 | 4 | 6;
+  mode?: "live" | "aligned";
 };
 export const emptyWorkspace: Workspace = {
   version: 1,
@@ -36,6 +37,7 @@ export function readWorkspace(text: string | null): Workspace | null {
         MAX_SELECTION,
       ),
       layout: value.layout,
+      mode: value.mode === "live" ? "live" : "aligned",
     };
   } catch {
     return null;
@@ -48,6 +50,24 @@ export function addChannel(workspace: Workspace, id: string): Workspace {
   )
     return workspace;
   return { ...workspace, channelIds: [...workspace.channelIds, id] };
+}
+export const LIBRARY_KEY = "cctv-monitor-library-v2";
+export type SavedWorkspace = { id: string; workspace: Workspace };
+export function readLibrary(text: string | null): SavedWorkspace[] {
+  try {
+    const value = JSON.parse(text ?? "null");
+    if (!Array.isArray(value)) return [];
+    const ids = new Set<string>();
+    return value.flatMap((entry) => {
+      const workspace = readWorkspace(JSON.stringify(entry?.workspace));
+      if (!workspace || typeof entry.id !== "string" || ids.has(entry.id))
+        return [];
+      ids.add(entry.id);
+      return [{ id: entry.id, workspace }];
+    });
+  } catch {
+    return [];
+  }
 }
 export function moveChannel(ids: string[], from: number, to: number): string[] {
   if (from < 0 || to < 0 || from >= ids.length || to >= ids.length) return ids;

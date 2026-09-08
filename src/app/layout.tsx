@@ -7,6 +7,19 @@ export const metadata: Metadata = {
   description: "Peta interaktif CCTV publik DKI Jakarta.",
 };
 
-export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
-  return <html lang="id"><body>{children}<Analytics /></body></html>;
+export default function RootLayout({
+  children,
+}: Readonly<{ children: React.ReactNode }>) {
+  return (
+    <html lang="id">
+      <head>
+        <link rel="preconnect" href="https://dki-jkt.balitower.co.id:7028" />
+        <link rel="preconnect" href="https://cctv-jsc.balitower.co.id:8011" />
+      </head>
+      <body>
+        {children}
+        <Analytics />
+      </body>
+    </html>
+  );
 }

@@ -1,7 +1,30 @@
 "use client";
 /* eslint-disable react-hooks/set-state-in-effect */
 import * as Dialog from "@radix-ui/react-dialog";
-import { useCallback, useEffect, useMemo, useRef, useState } from "react";
+import {
+  ArrowDownUp,
+  ArrowLeft,
+  Check,
+  ChevronLeft,
+  ChevronRight,
+  Clock3,
+  Info,
+  ListFilter,
+  Pause,
+  Play,
+  Radio,
+  Save,
+  Search,
+  Settings2,
+} from "lucide-react";
+import {
+  useCallback,
+  useEffect,
+  useLayoutEffect,
+  useMemo,
+  useRef,
+  useState,
+} from "react";
 import type { CameraSite, StreamHealth } from "@/domain/cameras/types";
 import { normalizeText } from "@/domain/cameras/camera";
 import type { PlayerController } from "@/features/video/controller";
@@ -14,8 +37,10 @@ import {
 import { Synchronizer } from "./synchronizer";
 import { MonitorTile, monitorButton } from "./monitor-tile";
 import { geographicOrder } from "./preview";
+import type { useWorkspace } from "./use-workspace";
 
 export function MonitorWorkspace({
+  library,
   streamHealth,
   sites,
   workspace,
@@ -24,6 +49,7 @@ export function MonitorWorkspace({
   onSave,
   notice,
 }: {
+  library: ReturnType<typeof useWorkspace>;
   streamHealth: Record<string, StreamHealth>;
   sites: CameraSite[];
   workspace: Workspace;
@@ -47,11 +73,40 @@ export function MonitorWorkspace({
   const [audioId, setAudioId] = useState<string | null>(null);
   const [dragTarget, setDragTarget] = useState<string | null>(null);
   const [orderNotice, setOrderNotice] = useState("");
-  const [mode, setMode] = useState<"live" | "aligned">("aligned");
+  const mode = workspace.mode ?? "aligned";
   const [sync, setSync] = useState({ message: "", members: [] as string[] });
   const controllers = useRef(new Map<string, PlayerController>());
   const coordinator = useRef(new Synchronizer());
   const pickerRef = useRef<HTMLInputElement>(null);
+  const gridRef = useRef<HTMLDivElement>(null);
+  useLayoutEffect(() => {
+    const tiles = Array.from(
+      gridRef.current?.querySelectorAll<HTMLElement>("[data-camera-id]") ?? [],
+    ).filter((tile) => tile.offsetWidth > 0);
+    const source = tiles.findIndex((tile) => tile.dataset.dragging === "true");
+    const target = tiles.findIndex(
+      (tile) => tile.dataset.cameraId === dragTarget,
+    );
+    tiles.forEach((tile) => {
+      tile.style.transform = "";
+    });
+    if (source < 0 || target < 0 || source === target) return;
+    const rects = tiles.map((tile) => tile.getBoundingClientRect());
+    const order = moveChannel(
+      tiles.map((tile) => tile.dataset.cameraId!),
+      source,
+      target,
+    );
+    tiles.forEach((tile, index) => {
+      if (index === source) return;
+      const destination = order.indexOf(tile.dataset.cameraId!);
+      tile.style.transform = `translate(${rects[destination].left - rects[index].left}px, ${rects[destination].top - rects[index].top}px)`;
+    });
+    return () =>
+      tiles.forEach((tile) => {
+        tile.style.transform = "";
+      });
+  }, [dragTarget]);
   const register = useCallback(
     (id: string, controller: PlayerController | null) => {
       if (controller) controllers.current.set(id, controller);
@@ -178,7 +233,7 @@ export function MonitorWorkspace({
     >
       <Dialog.Portal>
         <Dialog.Overlay className="fixed inset-0 z-40 bg-black/70" />
-        <Dialog.Content className="fixed inset-0 z-50 overflow-y-auto bg-slate-950 p-3 text-white outline-none md:p-5">
+        <Dialog.Content className="monitor-surface fixed inset-0 z-50 overflow-y-auto bg-[#090d12] p-2 text-white outline-none md:p-3">
           <header className="sticky -top-3 z-20 mb-3 flex flex-wrap items-center justify-between gap-2 border-b border-slate-700 bg-slate-950/95 py-2 backdrop-blur md:-top-5">
             <div className="min-w-0 basis-full md:flex-1 md:basis-auto">
               <Dialog.Title
@@ -187,10 +242,35 @@ export function MonitorWorkspace({
               >
                 {workspace.name || "Monitor lalu lintas"}
               </Dialog.Title>
+              <select
+                aria-label="Susunan tersimpan"
+                className="my-1 max-w-full rounded border border-white/20 bg-[#151b23] p-2 text-sm"
+                value={library.activeId}
+                onChange={(e) => {
+                  if (library.switchTo(e.target.value)) {
+                    setPage(0);
+                    setFocused(null);
+                    setReplaceId(null);
+                    setRunning(false);
+                  }
+                }}
+              >
+                <option value="">Susunan baru</option>
+                {library.saved.map((item) => (
+                  <option key={item.id} value={item.id}>
+                    {item.workspace.name}
+                  </option>
+                ))}
+              </select>
+              {library.dirty && (
+                <span className="ml-2 text-xs text-amber-300">
+                  Belum disimpan
+                </span>
+              )}
               <Dialog.Description className="sr-only">
                 Pilih kamera, atur urutan ruas, lalu mulai pemantauan.
               </Dialog.Description>
-              <span className="text-xs text-slate-400">
+              <span className="ml-2 text-xs text-slate-400">
                 {workspace.channelIds.length} kamera
               </span>
             </div>
@@ -198,7 +278,9 @@ export function MonitorWorkspace({
               <summary
                 className={`${monitorButton} cursor-pointer text-sky-200`}
               >
-                <span role="status">{syncLabel}</span> ⓘ
+                <Clock3 size={16} aria-hidden="true" />
+                <span role="status">{syncLabel}</span>
+                <Info size={14} aria-hidden="true" />
               </summary>
               <div className="absolute right-0 top-full z-30 mt-2 w-[min(320px,85vw)] rounded-xl border border-slate-600 bg-slate-900 p-4 text-sm shadow-xl">
                 <p className="font-semibold">Detail waktu</p>
@@ -227,20 +309,37 @@ export function MonitorWorkspace({
               aria-controls="monitor-settings"
               onClick={() => setPickerOpen((value) => !value)}
             >
-              {pickerOpen ? "Selesai mengatur" : "Atur"}
+              {pickerOpen ? (
+                <>
+                  <Check size={16} aria-hidden="true" /> Selesai
+                </>
+              ) : (
+                <>
+                  <Settings2 size={16} aria-hidden="true" /> Atur
+                </>
+              )}
             </button>
             <button
-              className="min-h-11 rounded-lg bg-jakarta-orange px-4 py-2 text-sm font-semibold text-slate-950 hover:brightness-110 disabled:opacity-40"
+              className="inline-flex min-h-11 items-center justify-center gap-2 rounded-lg bg-jakarta-orange px-4 py-2 text-sm font-semibold text-slate-950 hover:brightness-110 disabled:opacity-40"
               disabled={!workspace.channelIds.length}
               onClick={() => {
                 if (!running) setPickerOpen(false);
                 setRunning((v) => !v);
               }}
             >
-              {running ? "Jeda semua" : "Mulai monitor"}
+              {running ? (
+                <>
+                  <Pause size={17} aria-hidden="true" /> Jeda semua
+                </>
+              ) : (
+                <>
+                  <Play size={17} fill="currentColor" aria-hidden="true" />
+                  Mulai monitor
+                </>
+              )}
             </button>
             <Dialog.Close className={monitorButton}>
-              Kembali ke peta
+              <ArrowLeft size={17} aria-hidden="true" /> Kembali ke peta
             </Dialog.Close>
           </header>
           <div id="monitor-settings" hidden={!pickerOpen}>
@@ -258,14 +357,42 @@ export function MonitorWorkspace({
                 />
               </label>
               <button className={monitorButton} onClick={onSave}>
-                Simpan susunan
+                <Save size={16} aria-hidden="true" /> Simpan susunan
               </button>
+              <button
+                className={monitorButton}
+                onClick={() => library.save(true)}
+              >
+                Simpan sebagai baru
+              </button>
+              <button
+                className={monitorButton}
+                onClick={() => {
+                  if (library.switchTo("")) {
+                    setRunning(false);
+                    setPage(0);
+                    setFocused(null);
+                  }
+                }}
+              >
+                Susunan baru
+              </button>
+              <button
+                className={monitorButton}
+                disabled={!library.activeId}
+                onClick={library.remove}
+              >
+                Hapus susunan
+              </button>
+              <span className="text-xs text-slate-400">
+                Tersimpan di perangkat ini
+              </span>
               <button
                 className={monitorButton}
                 disabled={!running}
                 onClick={live}
               >
-                Ke siaran terbaru
+                <Radio size={16} aria-hidden="true" /> Ke siaran terbaru
               </button>
               <label className="text-xs text-slate-300">
                 Layout desktop
@@ -308,17 +435,24 @@ export function MonitorWorkspace({
                   className={monitorButton}
                   onClick={() => setReplaceId(null)}
                 >
-                  Batal mengganti
+                  <ArrowLeft size={16} aria-hidden="true" /> Batal mengganti
                 </button>
               )}
-              <input
-                ref={pickerRef}
-                aria-label="Cari kamera monitor"
-                placeholder="Jalan, area, atau ID…"
-                value={query}
-                onChange={(e) => setQuery(e.target.value)}
-                className="my-2 min-h-11 w-full rounded-lg border border-slate-600 bg-slate-950 px-3 text-sm"
-              />
+              <label className="relative my-2 block">
+                <Search
+                  className="pointer-events-none absolute top-1/2 left-3 -translate-y-1/2 text-slate-500"
+                  size={16}
+                  aria-hidden="true"
+                />
+                <span className="sr-only">Cari kamera monitor</span>
+                <input
+                  ref={pickerRef}
+                  placeholder="Jalan, area, atau ID…"
+                  value={query}
+                  onChange={(e) => setQuery(e.target.value)}
+                  className="min-h-11 w-full rounded-lg border border-slate-600 bg-slate-950 py-2 pr-3 pl-9 text-sm"
+                />
+              </label>
               <select
                 aria-label="Filter ruas monitor"
                 value={road}
@@ -407,7 +541,7 @@ export function MonitorWorkspace({
                       });
                     }}
                   >
-                    Atur utara → selatan
+                    <ListFilter size={16} aria-hidden="true" /> Utara ke selatan
                   </button>
                   <button
                     className={monitorButton}
@@ -422,7 +556,7 @@ export function MonitorWorkspace({
                       });
                     }}
                   >
-                    Balik urutan
+                    <ArrowDownUp size={16} aria-hidden="true" /> Balik urutan
                   </button>
                   <label className="text-sm">
                     Waktu
@@ -430,7 +564,10 @@ export function MonitorWorkspace({
                       aria-label="Mode waktu"
                       value={mode}
                       onChange={(e) => {
-                        setMode(e.target.value as "live" | "aligned");
+                        onChange({
+                          ...workspace,
+                          mode: e.target.value as "live" | "aligned",
+                        });
                         if (e.target.value === "live") live();
                       }}
                       className={`ml-2 bg-slate-900 ${monitorButton}`}
@@ -481,7 +618,7 @@ export function MonitorWorkspace({
                   disabled={currentPage === 0}
                   onClick={() => setPage(currentPage - 1)}
                 >
-                  Sebelumnya
+                  <ChevronLeft size={17} aria-hidden="true" /> Sebelumnya
                 </button>
                 <span>
                   Halaman {currentPage + 1}/{pages} · maks. {capacity} video
@@ -492,7 +629,7 @@ export function MonitorWorkspace({
                   disabled={currentPage >= pages - 1}
                   onClick={() => setPage(currentPage + 1)}
                 >
-                  Berikutnya
+                  Berikutnya <ChevronRight size={17} aria-hidden="true" />
                 </button>
               </div>
               {!workspace.channelIds.length && (
@@ -501,7 +638,8 @@ export function MonitorWorkspace({
                 </p>
               )}
               <div
-                className={`grid gap-3 ${capacity === 6 ? "md:grid-cols-3" : "md:grid-cols-2"}`}
+                ref={gridRef}
+                className={`grid gap-2 ${capacity === 6 ? "md:grid-cols-3" : "md:grid-cols-2"}`}
               >
                 {workspace.channelIds.map((id, index) => (
                   <div
