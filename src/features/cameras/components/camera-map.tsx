@@ -2,7 +2,7 @@
 
 import L from "leaflet";
 import { Layers, Video } from "lucide-react";
-import { useEffect, useMemo, useState } from "react";
+import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import {
   MapContainer,
   Marker,
@@ -76,10 +76,14 @@ function Viewport({
 }: {
   onChange: (bounds: [number, number, number, number], zoom: number) => void;
 }) {
-  const map = useMapEvents({ moveend: update, zoomend: update });
-  function update() {
+  const map = useMap();
+  const onChangeRef = useRef(onChange);
+  useEffect(() => {
+    onChangeRef.current = onChange;
+  }, [onChange]);
+  const update = useCallback(() => {
     const bounds = map.getBounds();
-    onChange(
+    onChangeRef.current(
       [
         bounds.getWest(),
         bounds.getSouth(),
@@ -88,10 +92,15 @@ function Viewport({
       ],
       map.getZoom(),
     );
-  }
+  }, [map]);
+  const handlers = useMemo(
+    () => ({ moveend: update, zoomend: update }),
+    [update],
+  );
+  useMapEvents(handlers);
   useEffect(() => {
     update();
-  }, []); // eslint-disable-line react-hooks/exhaustive-deps
+  }, [update]);
   return null;
 }
 
@@ -306,8 +315,12 @@ export function CameraMap({
       />
       <Viewport
         onChange={(bounds, value) => {
-          setViewport(bounds);
-          setZoom(value);
+          setViewport((current) =>
+            current.every((coordinate, index) => coordinate === bounds[index])
+              ? current
+              : bounds,
+          );
+          setZoom((current) => (current === value ? current : value));
         }}
       />
       <Focus
