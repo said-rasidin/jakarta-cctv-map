@@ -28,7 +28,7 @@ export function nameFromCameraUrl(
   try {
     const parsed = new URL(url);
     if (
-      !["dki-jkt.balitower.co.id", "cctv-jsc.balitower.co.id"].includes(
+      !["dki-jkt.balitower.co.id", "jakcctv.jakarta.go.id"].includes(
         parsed.hostname,
       )
     )
@@ -39,6 +39,8 @@ export function nameFromCameraUrl(
     let location: string;
     if (/^\d+_JK[UBPST]_/.test(token)) {
       location = token.split("_").slice(3, -1).join(" ");
+    } else if (/^\d{5,}-.+_CCTV-\d+$/i.test(token)) {
+      location = token.replace(/^\d{5,}-/, "").replace(/_CCTV-\d+$/i, "");
     } else if (/-\d{5,}_\d+$/.test(token)) {
       location = token.replace(/-\d{5,}_\d+$/, "");
     } else return null;

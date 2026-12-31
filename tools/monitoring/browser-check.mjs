@@ -10,7 +10,7 @@ let playlists = 0;
 const epoch = Date.now() - 60000;
 await context.route("**/api/stream-health?**", (route) => route.fulfill({ json: { status: "available" } }));
 await context.route("**/api/map-tiles/**", (route) => route.fulfill({ status: 204 }));
-await context.route(/https:\/\/(?:dki-jkt|cctv-jsc)\.balitower\.co\.id/, async (route) => {
+await context.route(/https:\/\/(?:dki-jkt\.balitower\.co|jakcctv\.jakarta\.go)\.id/, async (route) => {
   const url = route.request().url();
   if (url.includes(".m3u8")) {
     playlists++;

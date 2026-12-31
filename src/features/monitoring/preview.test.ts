@@ -9,10 +9,10 @@ describe("monitor previews and ordering", () => {
     ).toBe(`${origin}/502491_JKP_CCTV-01/preview.jpg`);
     expect(
       cameraPreviewUrl(
-        "https://cctv-jsc.balitower.co.id:8011/Senayan-018-705979_2/embed.html",
+        "https://jakcctv.jakarta.go.id/Senayan-018-705979_2/embed.html",
       ),
     ).toBe(
-      "https://cctv-jsc.balitower.co.id:8011/Senayan-018-705979_2/preview.jpg",
+      "https://jakcctv.jakarta.go.id/Senayan-018-705979_2/preview.mp4",
     );
   });
   it("rejects unrelated origins and malformed inputs", () => {

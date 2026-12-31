@@ -4,13 +4,13 @@ import overrides from "../../../data/manual/overrides.json";
 
 describe("reviewed camera positions", () => {
   it("keeps the existing catalog and official playback sources", () => {
-    expect(dataset.sites).toHaveLength(38);
-    expect(new Set(dataset.sites.map((site) => site.id)).size).toBe(38);
+    expect(dataset.sites).toHaveLength(39);
+    expect(new Set(dataset.sites.map((site) => site.id)).size).toBe(39);
     for (const site of dataset.sites) {
       for (const channel of site.channels) {
         expect([
           "dki-jkt.balitower.co.id",
-          "cctv-jsc.balitower.co.id",
+          "jakcctv.jakarta.go.id",
         ]).toContain(new URL(channel.sourceUrl).hostname);
         expect(Number.isFinite(channel.coordinates.lat)).toBe(true);
         expect(Number.isFinite(channel.coordinates.lng)).toBe(true);

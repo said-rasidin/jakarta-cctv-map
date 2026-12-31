@@ -1,21 +1,19 @@
-/** Only derive snapshots for the known public Bali Tower stream origin. */
+const PREVIEW_FILES: Record<string, string> = {
+  "https://dki-jkt.balitower.co.id:7028": "preview.jpg",
+  "https://jakcctv.jakarta.go.id": "preview.mp4",
+};
+
+/** Only derive snapshots for the known public stream origins. The jakcctv host has no JPEG snapshot, only a single-frame MP4. */
 export function cameraPreviewUrl(
   value: string | null | undefined,
 ): string | null {
   try {
     const url = new URL(value ?? "");
-    if (
-      ![
-        "https://dki-jkt.balitower.co.id:7028",
-        "https://cctv-jsc.balitower.co.id:8011",
-      ].includes(url.origin) ||
-      url.username ||
-      url.password
-    )
-      return null;
+    const file = PREVIEW_FILES[url.origin];
+    if (!file || url.username || url.password) return null;
     const parts = url.pathname.split("/").filter(Boolean);
     if (parts.length < 1 || !/^[\w.-]+$/.test(parts[0])) return null;
-    return `${url.origin}/${parts[0]}/preview.jpg`;
+    return `${url.origin}/${parts[0]}/${file}`;
   } catch {
     return null;
   }

@@ -199,7 +199,7 @@ export function DirectVideoPlayer({
         playsInline
         controls
         crossOrigin="anonymous"
-        poster={poster ?? undefined}
+        poster={poster?.endsWith(".jpg") ? poster : undefined}
         preload="auto"
       />
       {message && (

@@ -130,11 +130,12 @@ export function CameraViewer({
   return (
     <Dialog.Root open={open} onOpenChange={onOpenChange}>
       <Dialog.Portal>
-        <Dialog.Overlay className="fixed inset-0 z-40 bg-black/70 backdrop-blur-sm" />
-        <Dialog.Content className="fixed inset-x-0 bottom-0 z-50 max-h-[92vh] overflow-auto rounded-t-3xl border border-slate-700 bg-slate-900 p-4 shadow-2xl outline-none md:inset-y-0 md:right-0 md:left-auto md:w-[min(680px,56vw)] md:rounded-none md:border-y-0 md:border-r-0">
+        <Dialog.Overlay className="fixed inset-0 z-40 bg-[#17201f]/70 backdrop-blur-[2px]" />
+        <Dialog.Content className="fixed inset-0 z-50 h-dvh max-h-dvh overflow-auto border border-[#52615d] bg-[#22302e] p-5 shadow-2xl outline-none md:right-0 md:left-auto md:w-[min(720px,58vw)] md:rounded-l-[24px] md:border-y-0 md:border-r-0">
           <div className="mb-4 flex items-start justify-between gap-3">
             <div>
-              <Dialog.Title className="text-base font-semibold text-white">
+              <p className="text-[10px] font-bold uppercase tracking-[0.16em] text-jakarta-orange">Pratinjau publik</p>
+              <Dialog.Title className="mt-1 text-lg font-bold tracking-tight text-white">
                 {site.name}
               </Dialog.Title>
               <Dialog.Description className="mt-1 text-sm text-slate-400">
@@ -142,7 +143,7 @@ export function CameraViewer({
               </Dialog.Description>
             </div>
             <Dialog.Close
-              className="rounded-lg p-2 text-slate-300 hover:bg-slate-800"
+              className="grid h-11 w-11 place-items-center rounded-xl text-slate-300 hover:bg-slate-800"
               aria-label="Tutup"
             >
               <X size={20} />
@@ -157,14 +158,14 @@ export function CameraViewer({
             }}
           >
             <Tabs.List
-              className="mb-3 flex flex-wrap gap-2"
+              className="mb-3 flex flex-wrap gap-2 border-b border-white/10 pb-3"
               aria-label="Pilih kamera"
             >
               {site.channels.map((channel) => (
                 <Tabs.Trigger
                   key={channel.id}
                   value={channel.id}
-                  className="rounded-full border border-slate-700 px-3 py-1.5 text-xs font-medium text-slate-300 data-[state=active]:border-sky-400 data-[state=active]:bg-sky-400/15 data-[state=active]:text-sky-200"
+                  className="min-h-11 rounded-lg border border-slate-600 px-3 py-1.5 text-xs font-medium text-slate-300 data-[state=active]:border-jakarta-orange data-[state=active]:bg-jakarta-orange/15 data-[state=active]:text-jakarta-orange"
                 >
                   {channel.label}
                 </Tabs.Trigger>
@@ -264,8 +265,8 @@ export function CameraViewer({
           </p>
           {showDirect && AI_FEATURE_ENABLED && (
             <p className="mt-1 text-xs text-slate-500">
-              AI hanya menganalisis kamera yang sedang dibuka dan berhenti saat
-              pemutar ditutup.
+              Analitik diproses langsung di perangkat Anda dan hanya aktif saat
+              kamera ini sedang dibuka.
             </p>
           )}
           <div className="mt-4 flex flex-wrap gap-2">
@@ -277,7 +278,7 @@ export function CameraViewer({
                   monitorIds.length >= 12
                 }
                 onClick={() => onAddToMonitor(active.id)}
-                className="inline-flex min-h-11 items-center gap-2 rounded-lg bg-sky-600 px-3 text-sm text-white disabled:opacity-50"
+                className="inline-flex min-h-11 items-center gap-2 rounded-xl bg-jakarta-orange px-3 text-sm font-semibold text-slate-950 disabled:opacity-50"
               >
                 <LayoutGrid size={16} aria-hidden="true" />
                 {monitorIds.includes(active.id)
@@ -289,13 +290,13 @@ export function CameraViewer({
               <>
                 <button
                   onClick={retry}
-                  className="inline-flex items-center gap-2 rounded-lg bg-slate-800 px-3 py-2 text-sm font-medium text-white hover:bg-slate-700"
+                className="inline-flex min-h-11 items-center gap-2 rounded-xl border border-slate-600 bg-slate-800 px-3 py-2 text-sm font-medium text-white hover:bg-slate-700"
                 >
                   <RefreshCw size={16} /> Coba lagi
                 </button>
                 <button
                   onClick={fullscreen}
-                  className="inline-flex items-center gap-2 rounded-lg bg-slate-800 px-3 py-2 text-sm font-medium text-white hover:bg-slate-700"
+                className="inline-flex min-h-11 items-center gap-2 rounded-xl border border-slate-600 bg-slate-800 px-3 py-2 text-sm font-medium text-white hover:bg-slate-700"
                 >
                   <Maximize2 size={16} /> Layar penuh
                 </button>
@@ -305,7 +306,7 @@ export function CameraViewer({
               href={active.sourceUrl}
               target="_blank"
               rel="noreferrer"
-              className="inline-flex items-center gap-2 rounded-lg bg-sky-500 px-3 py-2 text-sm font-semibold text-slate-950 hover:bg-sky-400"
+              className="inline-flex min-h-11 items-center gap-2 rounded-xl bg-white px-3 py-2 text-sm font-semibold text-slate-950 hover:bg-slate-100"
             >
               <ExternalLink size={16} />{" "}
               {hasStream ? "Buka tautan sumber" : "Buka katalog sumber"}

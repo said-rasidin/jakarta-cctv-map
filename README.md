@@ -71,7 +71,7 @@ While watching, the toolbar shows one group timing status. Open it for timing de
 
 Only the streams on the current page load. On mobile, playback is limited to two cameras to keep the page responsive. Pausing, switching tabs, closing the workspace, or removing a camera releases playback resources.
 
-Before starting or while paused, visible tiles request a single `preview.jpg` directly from their known public Bali Tower stream origin. There is no automatic refresh or video download for previews. Snapshots can be old: their timestamps and camera availability are not verified. Failed or unsupported previews display an explanation; you can still start the stream. Off-page and background tiles do not mount preview images.
+Before starting or while paused, visible tiles request a single snapshot directly from their known public stream origin: `preview.jpg` from Bali Tower, or the single-frame `preview.mp4` from `jakcctv.jakarta.go.id`. There is no automatic refresh or live stream download for previews. Snapshots can be old: their timestamps and camera availability are not verified. Failed or unsupported previews display an explanation; you can still start the stream. Off-page and background tiles do not mount preview images.
 
 The navy/blue interface and orange accents are inspired by [the official +Jakarta color identity](https://www.jakarta.go.id/informasi-kolaborasi) (Biru Abang and Jingga Bis Kota), with interface-specific shades. This is not an official Jakarta government application.
 

@@ -3,7 +3,7 @@ import { resolve } from "node:path";
 import type { CameraDataset } from "../../src/domain/cameras/types";
 
 const DATASET_PATH = resolve("data/generated/cameras.json");
-const ALLOWED_HOSTS = new Set(["dki-jkt.balitower.co.id", "cctv-jsc.balitower.co.id"]);
+const ALLOWED_HOSTS = new Set(["dki-jkt.balitower.co.id", "jakcctv.jakarta.go.id"]);
 const CONCURRENCY = 4;
 const TIMEOUT_MS = 15_000;
 const TEST_ORIGIN = "http://localhost:3000";
@@ -12,7 +12,7 @@ type CheckResult = { url: string; error?: string };
 
 function validateUrl(url: string) {
   const parsed = new URL(url);
-  if (parsed.protocol !== "https:" || !ALLOWED_HOSTS.has(parsed.hostname)) throw new Error("URL is not an allowlisted Bali Tower HTTPS host");
+  if (parsed.protocol !== "https:" || !ALLOWED_HOSTS.has(parsed.hostname)) throw new Error("URL is not an allowlisted HTTPS stream host");
   return parsed;
 }
 

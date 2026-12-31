@@ -14,7 +14,7 @@ await context.route("**/api/map-tiles/**", (route) =>
   route.fulfill({ status: 204 }),
 );
 await context.route(
-  /https:\/\/(?:dki-jkt|cctv-jsc)\.balitower\.co\.id/,
+  /https:\/\/(?:dki-jkt\.balitower\.co|jakcctv\.jakarta\.go)\.id/,
   (route) => {
     if (route.request().url().endsWith("preview.jpg")) {
       previews++;

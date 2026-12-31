@@ -14,7 +14,7 @@ export default function RootLayout({
     <html lang="id">
       <head>
         <link rel="preconnect" href="https://dki-jkt.balitower.co.id:7028" />
-        <link rel="preconnect" href="https://cctv-jsc.balitower.co.id:8011" />
+        <link rel="preconnect" href="https://jakcctv.jakarta.go.id" />
       </head>
       <body>
         {children}

@@ -234,7 +234,7 @@ export function MonitorWorkspace({
       <Dialog.Portal>
         <Dialog.Overlay className="fixed inset-0 z-40 bg-black/70" />
         <Dialog.Content className="monitor-surface fixed inset-0 z-50 overflow-y-auto bg-[#090d12] p-2 text-white outline-none md:p-3">
-          <header className="sticky -top-3 z-20 mb-3 flex flex-wrap items-center justify-between gap-2 border-b border-slate-700 bg-slate-950/95 py-2 backdrop-blur md:-top-5">
+          <header className="sticky -top-3 z-20 mb-3 flex flex-wrap items-center justify-between gap-2 border-b border-slate-700 bg-slate-950 py-2 md:-top-5">
             <div className="min-w-0 basis-full md:flex-1 md:basis-auto">
               <Dialog.Title
                 className="truncate text-lg font-semibold"
@@ -684,7 +684,9 @@ export function MonitorWorkspace({
                           pickerRef.current?.focus();
                           pickerRef.current?.scrollIntoView({
                             block: "center",
-                            behavior: "smooth",
+                            behavior: window.matchMedia("(prefers-reduced-motion: reduce)").matches
+                              ? "auto"
+                              : "smooth",
                           });
                         });
                       }}

@@ -20,9 +20,17 @@ describe("URL-derived road names", () => {
   it("retains area camera numbers but removes provider IDs", () => {
     expect(
       nameFromCameraUrl(
-        "https://cctv-jsc.balitower.co.id:8011/Senayan-018-705979_2/embed.html",
+        "https://jakcctv.jakarta.go.id/Senayan-018-705979_2/embed.html",
       ),
     ).toEqual({ name: "Senayan 018", roadName: "Senayan" });
+    expect(
+      nameFromCameraUrl(
+        "https://dki-jkt.balitower.co.id:7028/501968-Simpang-Jl-Nurdin-Raya-C01_CCTV-01/embed.html",
+      ),
+    ).toEqual({
+      name: "Simpang Jl. Nurdin Raya C01",
+      roadName: "Jl. Nurdin Raya",
+    });
     expect(nameFromCameraUrl("https://example.com/foo")).toBeNull();
   });
   it("keeps current coordinates, URLs and identity untouched and is idempotent", () => {

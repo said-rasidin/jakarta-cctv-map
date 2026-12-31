@@ -24,12 +24,12 @@
         {
           "id": "700014-cctv-1",
           "label": "CCTV-1",
-          "embedUrl": "https://cctv-jsc.balitower.co.id:8011/Bendungan-Hilir-003-700014_1/embed.html?proto=hls",
-          "sourceUrl": "https://cctv-jsc.balitower.co.id:8011/Bendungan-Hilir-003-700014_1/embed.html?proto=hls",
+          "embedUrl": "https://jakcctv.jakarta.go.id/Bendungan-Hilir-003-700014_1/embed.html?proto=hls",
+          "sourceUrl": "https://jakcctv.jakarta.go.id/Bendungan-Hilir-003-700014_1/embed.html?proto=hls",
           "playback": {
             "kind": "hls",
-            "url": "https://cctv-jsc.balitower.co.id:8011/Bendungan-Hilir-003-700014_1/index.m3u8",
-            "embedUrl": "https://cctv-jsc.balitower.co.id:8011/Bendungan-Hilir-003-700014_1/embed.html?proto=hls",
+            "url": "https://jakcctv.jakarta.go.id/Bendungan-Hilir-003-700014_1/index.m3u8",
+            "embedUrl": "https://jakcctv.jakarta.go.id/Bendungan-Hilir-003-700014_1/embed.html?proto=hls",
             "corsCapture": "unknown",
             "checkedAt": null,
             "aiEligible": true
@@ -44,12 +44,12 @@
         {
           "id": "700014-cctv-2",
           "label": "CCTV-2",
-          "embedUrl": "https://cctv-jsc.balitower.co.id:8011/Bendungan-Hilir-003-700014_2/embed.html?proto=hls",
-          "sourceUrl": "https://cctv-jsc.balitower.co.id:8011/Bendungan-Hilir-003-700014_2/embed.html?proto=hls",
+          "embedUrl": "https://jakcctv.jakarta.go.id/Bendungan-Hilir-003-700014_2/embed.html?proto=hls",
+          "sourceUrl": "https://jakcctv.jakarta.go.id/Bendungan-Hilir-003-700014_2/embed.html?proto=hls",
           "playback": {
             "kind": "hls",
-            "url": "https://cctv-jsc.balitower.co.id:8011/Bendungan-Hilir-003-700014_2/index.m3u8",
-            "embedUrl": "https://cctv-jsc.balitower.co.id:8011/Bendungan-Hilir-003-700014_2/embed.html?proto=hls",
+            "url": "https://jakcctv.jakarta.go.id/Bendungan-Hilir-003-700014_2/index.m3u8",
+            "embedUrl": "https://jakcctv.jakarta.go.id/Bendungan-Hilir-003-700014_2/embed.html?proto=hls",
             "corsCapture": "unknown",
             "checkedAt": null,
             "aiEligible": true
@@ -64,12 +64,12 @@
         {
           "id": "700014-cctv-3",
           "label": "CCTV-3",
-          "embedUrl": "https://cctv-jsc.balitower.co.id:8011/Bendungan-Hilir-003-700014_3/embed.html?proto=hls",
-          "sourceUrl": "https://cctv-jsc.balitower.co.id:8011/Bendungan-Hilir-003-700014_3/embed.html?proto=hls",
+          "embedUrl": "https://jakcctv.jakarta.go.id/Bendungan-Hilir-003-700014_3/embed.html?proto=hls",
+          "sourceUrl": "https://jakcctv.jakarta.go.id/Bendungan-Hilir-003-700014_3/embed.html?proto=hls",
           "playback": {
             "kind": "hls",
-            "url": "https://cctv-jsc.balitower.co.id:8011/Bendungan-Hilir-003-700014_3/index.m3u8",
-            "embedUrl": "https://cctv-jsc.balitower.co.id:8011/Bendungan-Hilir-003-700014_3/embed.html?proto=hls",
+            "url": "https://jakcctv.jakarta.go.id/Bendungan-Hilir-003-700014_3/index.m3u8",
+            "embedUrl": "https://jakcctv.jakarta.go.id/Bendungan-Hilir-003-700014_3/embed.html?proto=hls",
             "corsCapture": "unknown",
             "checkedAt": null,
             "aiEligible": true
@@ -84,12 +84,12 @@
         {
           "id": "700014-cctv-4",
           "label": "CCTV-4",
-          "embedUrl": "https://cctv-jsc.balitower.co.id:8011/Bendungan-Hilir-003-700014_4/embed.html?proto=hls",
-          "sourceUrl": "https://cctv-jsc.balitower.co.id:8011/Bendungan-Hilir-003-700014_4/embed.html?proto=hls",
+          "embedUrl": "https://jakcctv.jakarta.go.id/Bendungan-Hilir-003-700014_4/embed.html?proto=hls",
+          "sourceUrl": "https://jakcctv.jakarta.go.id/Bendungan-Hilir-003-700014_4/embed.html?proto=hls",
           "playback": {
             "kind": "hls",
-            "url": "https://cctv-jsc.balitower.co.id:8011/Bendungan-Hilir-003-700014_4/index.m3u8",
-            "embedUrl": "https://cctv-jsc.balitower.co.id:8011/Bendungan-Hilir-003-700014_4/embed.html?proto=hls",
+            "url": "https://jakcctv.jakarta.go.id/Bendungan-Hilir-003-700014_4/index.m3u8",
+            "embedUrl": "https://jakcctv.jakarta.go.id/Bendungan-Hilir-003-700014_4/embed.html?proto=hls",
             "corsCapture": "unknown",
             "checkedAt": null,
             "aiEligible": true
@@ -1366,12 +1366,12 @@
         {
           "id": "700332-cctv-2",
           "label": "CCTV-2",
-          "embedUrl": "https://cctv-jsc.balitower.co.id:8011/Kebon-Melati-010-700332_2/embed.html?proto=hls",
-          "sourceUrl": "https://cctv-jsc.balitower.co.id:8011/Kebon-Melati-010-700332_2/embed.html?proto=hls",
+          "embedUrl": "https://jakcctv.jakarta.go.id/Kebon-Melati-010-700332_2/embed.html?proto=hls",
+          "sourceUrl": "https://jakcctv.jakarta.go.id/Kebon-Melati-010-700332_2/embed.html?proto=hls",
           "playback": {
             "kind": "hls",
-            "url": "https://cctv-jsc.balitower.co.id:8011/Kebon-Melati-010-700332_2/index.m3u8",
-            "embedUrl": "https://cctv-jsc.balitower.co.id:8011/Kebon-Melati-010-700332_2/embed.html?proto=hls",
+            "url": "https://jakcctv.jakarta.go.id/Kebon-Melati-010-700332_2/index.m3u8",
+            "embedUrl": "https://jakcctv.jakarta.go.id/Kebon-Melati-010-700332_2/embed.html?proto=hls",
             "corsCapture": "unknown",
             "checkedAt": null,
             "aiEligible": true
@@ -1386,12 +1386,12 @@
         {
           "id": "700332-cctv-3",
           "label": "CCTV-3",
-          "embedUrl": "https://cctv-jsc.balitower.co.id:8011/Kebon-Melati-010-700332_3/embed.html?proto=hls",
-          "sourceUrl": "https://cctv-jsc.balitower.co.id:8011/Kebon-Melati-010-700332_3/embed.html?proto=hls",
+          "embedUrl": "https://jakcctv.jakarta.go.id/Kebon-Melati-010-700332_3/embed.html?proto=hls",
+          "sourceUrl": "https://jakcctv.jakarta.go.id/Kebon-Melati-010-700332_3/embed.html?proto=hls",
           "playback": {
             "kind": "hls",
-            "url": "https://cctv-jsc.balitower.co.id:8011/Kebon-Melati-010-700332_3/index.m3u8",
-            "embedUrl": "https://cctv-jsc.balitower.co.id:8011/Kebon-Melati-010-700332_3/embed.html?proto=hls",
+            "url": "https://jakcctv.jakarta.go.id/Kebon-Melati-010-700332_3/index.m3u8",
+            "embedUrl": "https://jakcctv.jakarta.go.id/Kebon-Melati-010-700332_3/embed.html?proto=hls",
             "corsCapture": "unknown",
             "checkedAt": null,
             "aiEligible": true
@@ -1488,12 +1488,12 @@
         {
           "id": "705084-cctv-1",
           "label": "CCTV-1",
-          "embedUrl": "https://cctv-jsc.balitower.co.id:8011/Senayan-001-705084_1/embed.html?proto=hls",
-          "sourceUrl": "https://cctv-jsc.balitower.co.id:8011/Senayan-001-705084_1/embed.html?proto=hls",
+          "embedUrl": "https://jakcctv.jakarta.go.id/Senayan-001-705084_1/embed.html?proto=hls",
+          "sourceUrl": "https://jakcctv.jakarta.go.id/Senayan-001-705084_1/embed.html?proto=hls",
           "playback": {
             "kind": "hls",
-            "url": "https://cctv-jsc.balitower.co.id:8011/Senayan-001-705084_1/index.m3u8",
-            "embedUrl": "https://cctv-jsc.balitower.co.id:8011/Senayan-001-705084_1/embed.html?proto=hls",
+            "url": "https://jakcctv.jakarta.go.id/Senayan-001-705084_1/index.m3u8",
+            "embedUrl": "https://jakcctv.jakarta.go.id/Senayan-001-705084_1/embed.html?proto=hls",
             "corsCapture": "unknown",
             "checkedAt": null,
             "aiEligible": true
@@ -1508,12 +1508,12 @@
         {
           "id": "705084-cctv-2",
           "label": "CCTV-2",
-          "embedUrl": "https://cctv-jsc.balitower.co.id:8011/Senayan-001-705084_2/embed.html?proto=hls",
-          "sourceUrl": "https://cctv-jsc.balitower.co.id:8011/Senayan-001-705084_2/embed.html?proto=hls",
+          "embedUrl": "https://jakcctv.jakarta.go.id/Senayan-001-705084_2/embed.html?proto=hls",
+          "sourceUrl": "https://jakcctv.jakarta.go.id/Senayan-001-705084_2/embed.html?proto=hls",
           "playback": {
             "kind": "hls",
-            "url": "https://cctv-jsc.balitower.co.id:8011/Senayan-001-705084_2/index.m3u8",
-            "embedUrl": "https://cctv-jsc.balitower.co.id:8011/Senayan-001-705084_2/embed.html?proto=hls",
+            "url": "https://jakcctv.jakarta.go.id/Senayan-001-705084_2/index.m3u8",
+            "embedUrl": "https://jakcctv.jakarta.go.id/Senayan-001-705084_2/embed.html?proto=hls",
             "corsCapture": "unknown",
             "checkedAt": null,
             "aiEligible": true
@@ -1528,12 +1528,12 @@
         {
           "id": "705084-cctv-3",
           "label": "CCTV-3",
-          "embedUrl": "https://cctv-jsc.balitower.co.id:8011/Senayan-001-705084_3/embed.html?proto=hls",
-          "sourceUrl": "https://cctv-jsc.balitower.co.id:8011/Senayan-001-705084_3/embed.html?proto=hls",
+          "embedUrl": "https://jakcctv.jakarta.go.id/Senayan-001-705084_3/embed.html?proto=hls",
+          "sourceUrl": "https://jakcctv.jakarta.go.id/Senayan-001-705084_3/embed.html?proto=hls",
           "playback": {
             "kind": "hls",
-            "url": "https://cctv-jsc.balitower.co.id:8011/Senayan-001-705084_3/index.m3u8",
-            "embedUrl": "https://cctv-jsc.balitower.co.id:8011/Senayan-001-705084_3/embed.html?proto=hls",
+            "url": "https://jakcctv.jakarta.go.id/Senayan-001-705084_3/index.m3u8",
+            "embedUrl": "https://jakcctv.jakarta.go.id/Senayan-001-705084_3/embed.html?proto=hls",
             "corsCapture": "unknown",
             "checkedAt": null,
             "aiEligible": true
@@ -1548,12 +1548,12 @@
         {
           "id": "705084-cctv-4",
           "label": "CCTV-4",
-          "embedUrl": "https://cctv-jsc.balitower.co.id:8011/Senayan-001-705084_4/embed.html?proto=hls",
-          "sourceUrl": "https://cctv-jsc.balitower.co.id:8011/Senayan-001-705084_4/embed.html?proto=hls",
+          "embedUrl": "https://jakcctv.jakarta.go.id/Senayan-001-705084_4/embed.html?proto=hls",
+          "sourceUrl": "https://jakcctv.jakarta.go.id/Senayan-001-705084_4/embed.html?proto=hls",
           "playback": {
             "kind": "hls",
-            "url": "https://cctv-jsc.balitower.co.id:8011/Senayan-001-705084_4/index.m3u8",
-            "embedUrl": "https://cctv-jsc.balitower.co.id:8011/Senayan-001-705084_4/embed.html?proto=hls",
+            "url": "https://jakcctv.jakarta.go.id/Senayan-001-705084_4/index.m3u8",
+            "embedUrl": "https://jakcctv.jakarta.go.id/Senayan-001-705084_4/embed.html?proto=hls",
             "corsCapture": "unknown",
             "checkedAt": null,
             "aiEligible": true
@@ -1589,12 +1589,12 @@
         {
           "id": "705979-cctv-2",
           "label": "CCTV-2",
-          "embedUrl": "https://cctv-jsc.balitower.co.id:8011/Senayan-018-705979_2/embed.html?proto=hls",
-          "sourceUrl": "https://cctv-jsc.balitower.co.id:8011/Senayan-018-705979_2/embed.html?proto=hls",
+          "embedUrl": "https://jakcctv.jakarta.go.id/Senayan-018-705979_2/embed.html?proto=hls",
+          "sourceUrl": "https://jakcctv.jakarta.go.id/Senayan-018-705979_2/embed.html?proto=hls",
           "playback": {
             "kind": "hls",
-            "url": "https://cctv-jsc.balitower.co.id:8011/Senayan-018-705979_2/index.m3u8",
-            "embedUrl": "https://cctv-jsc.balitower.co.id:8011/Senayan-018-705979_2/embed.html?proto=hls",
+            "url": "https://jakcctv.jakarta.go.id/Senayan-018-705979_2/index.m3u8",
+            "embedUrl": "https://jakcctv.jakarta.go.id/Senayan-018-705979_2/embed.html?proto=hls",
             "corsCapture": "unknown",
             "checkedAt": null,
             "aiEligible": true
@@ -1609,12 +1609,12 @@
         {
           "id": "705979-cctv-3",
           "label": "CCTV-3",
-          "embedUrl": "https://cctv-jsc.balitower.co.id:8011/Senayan-018-705979_3/embed.html?proto=hls",
-          "sourceUrl": "https://cctv-jsc.balitower.co.id:8011/Senayan-018-705979_3/embed.html?proto=hls",
+          "embedUrl": "https://jakcctv.jakarta.go.id/Senayan-018-705979_3/embed.html?proto=hls",
+          "sourceUrl": "https://jakcctv.jakarta.go.id/Senayan-018-705979_3/embed.html?proto=hls",
           "playback": {
             "kind": "hls",
-            "url": "https://cctv-jsc.balitower.co.id:8011/Senayan-018-705979_3/index.m3u8",
-            "embedUrl": "https://cctv-jsc.balitower.co.id:8011/Senayan-018-705979_3/embed.html?proto=hls",
+            "url": "https://jakcctv.jakarta.go.id/Senayan-018-705979_3/index.m3u8",
+            "embedUrl": "https://jakcctv.jakarta.go.id/Senayan-018-705979_3/embed.html?proto=hls",
             "corsCapture": "unknown",
             "checkedAt": null,
             "aiEligible": true
@@ -1888,23 +1888,23 @@
       "searchText": "705651 cikoko 006 pancoran bali tower cctv 1 cctv 2 cctv 3 cctv 4 halte transjakarta cikoko",
       "channels": [
         {
-          "id": "705651-cctv-1", "label": "CCTV-1", "embedUrl": "https://cctv-jsc.balitower.co.id:8011/Cikoko-006-705651_1/embed.html?proto=hls", "sourceUrl": "https://cctv-jsc.balitower.co.id:8011/Cikoko-006-705651_1/embed.html?proto=hls",
-          "playback": { "kind": "hls", "url": "https://cctv-jsc.balitower.co.id:8011/Cikoko-006-705651_1/index.m3u8", "embedUrl": "https://cctv-jsc.balitower.co.id:8011/Cikoko-006-705651_1/embed.html?proto=hls", "corsCapture": "unknown", "checkedAt": null, "aiEligible": true },
+          "id": "705651-cctv-1", "label": "CCTV-1", "embedUrl": "https://jakcctv.jakarta.go.id/Cikoko-006-705651_1/embed.html?proto=hls", "sourceUrl": "https://jakcctv.jakarta.go.id/Cikoko-006-705651_1/embed.html?proto=hls",
+          "playback": { "kind": "hls", "url": "https://jakcctv.jakarta.go.id/Cikoko-006-705651_1/index.m3u8", "embedUrl": "https://jakcctv.jakarta.go.id/Cikoko-006-705651_1/embed.html?proto=hls", "corsCapture": "unknown", "checkedAt": null, "aiEligible": true },
           "coordinates": { "lat": -6.242893440781555, "lng": 106.85767403727141, "source": "manual" }, "roadName": "Cikoko"
         },
         {
-          "id": "705651-cctv-2", "label": "CCTV-2", "embedUrl": "https://cctv-jsc.balitower.co.id:8011/Cikoko-006-705651_2/embed.html?proto=hls", "sourceUrl": "https://cctv-jsc.balitower.co.id:8011/Cikoko-006-705651_2/embed.html?proto=hls",
-          "playback": { "kind": "hls", "url": "https://cctv-jsc.balitower.co.id:8011/Cikoko-006-705651_2/index.m3u8", "embedUrl": "https://cctv-jsc.balitower.co.id:8011/Cikoko-006-705651_2/embed.html?proto=hls", "corsCapture": "unknown", "checkedAt": null, "aiEligible": true },
+          "id": "705651-cctv-2", "label": "CCTV-2", "embedUrl": "https://jakcctv.jakarta.go.id/Cikoko-006-705651_2/embed.html?proto=hls", "sourceUrl": "https://jakcctv.jakarta.go.id/Cikoko-006-705651_2/embed.html?proto=hls",
+          "playback": { "kind": "hls", "url": "https://jakcctv.jakarta.go.id/Cikoko-006-705651_2/index.m3u8", "embedUrl": "https://jakcctv.jakarta.go.id/Cikoko-006-705651_2/embed.html?proto=hls", "corsCapture": "unknown", "checkedAt": null, "aiEligible": true },
           "coordinates": { "lat": -6.242893440781555, "lng": 106.85767403727141, "source": "manual" }, "roadName": "Cikoko"
         },
         {
-          "id": "705651-cctv-3", "label": "CCTV-3", "embedUrl": "https://cctv-jsc.balitower.co.id:8011/Cikoko-006-705651_3/embed.html?proto=hls", "sourceUrl": "https://cctv-jsc.balitower.co.id:8011/Cikoko-006-705651_3/embed.html?proto=hls",
-          "playback": { "kind": "hls", "url": "https://cctv-jsc.balitower.co.id:8011/Cikoko-006-705651_3/index.m3u8", "embedUrl": "https://cctv-jsc.balitower.co.id:8011/Cikoko-006-705651_3/embed.html?proto=hls", "corsCapture": "unknown", "checkedAt": null, "aiEligible": true },
+          "id": "705651-cctv-3", "label": "CCTV-3", "embedUrl": "https://jakcctv.jakarta.go.id/Cikoko-006-705651_3/embed.html?proto=hls", "sourceUrl": "https://jakcctv.jakarta.go.id/Cikoko-006-705651_3/embed.html?proto=hls",
+          "playback": { "kind": "hls", "url": "https://jakcctv.jakarta.go.id/Cikoko-006-705651_3/index.m3u8", "embedUrl": "https://jakcctv.jakarta.go.id/Cikoko-006-705651_3/embed.html?proto=hls", "corsCapture": "unknown", "checkedAt": null, "aiEligible": true },
           "coordinates": { "lat": -6.242893440781555, "lng": 106.85767403727141, "source": "manual" }, "roadName": "Cikoko"
         },
         {
-          "id": "705651-cctv-4", "label": "CCTV-4", "embedUrl": "https://cctv-jsc.balitower.co.id:8011/Cikoko-006-705651_4/embed.html?proto=hls", "sourceUrl": "https://cctv-jsc.balitower.co.id:8011/Cikoko-006-705651_4/embed.html?proto=hls",
-          "playback": { "kind": "hls", "url": "https://cctv-jsc.balitower.co.id:8011/Cikoko-006-705651_4/index.m3u8", "embedUrl": "https://cctv-jsc.balitower.co.id:8011/Cikoko-006-705651_4/embed.html?proto=hls", "corsCapture": "unknown", "checkedAt": null, "aiEligible": true },
+          "id": "705651-cctv-4", "label": "CCTV-4", "embedUrl": "https://jakcctv.jakarta.go.id/Cikoko-006-705651_4/embed.html?proto=hls", "sourceUrl": "https://jakcctv.jakarta.go.id/Cikoko-006-705651_4/embed.html?proto=hls",
+          "playback": { "kind": "hls", "url": "https://jakcctv.jakarta.go.id/Cikoko-006-705651_4/index.m3u8", "embedUrl": "https://jakcctv.jakarta.go.id/Cikoko-006-705651_4/embed.html?proto=hls", "corsCapture": "unknown", "checkedAt": null, "aiEligible": true },
           "coordinates": { "lat": -6.242893440781555, "lng": 106.85767403727141, "source": "manual" }, "roadName": "Cikoko"
         }
       ],
@@ -1925,18 +1925,18 @@
       "searchText": "705052 gatot subroto depan museum satria mandala setiabudi bali tower cctv 2 cctv 3 cctv 4 kuningan barat 003",
       "channels": [
         {
-          "id": "705052-cctv-2", "label": "CCTV-2", "embedUrl": "https://cctv-jsc.balitower.co.id:8011/Kuningan-Barat-003-705052_2/embed.html?proto=hls", "sourceUrl": "https://cctv-jsc.balitower.co.id:8011/Kuningan-Barat-003-705052_2/embed.html?proto=hls",
-          "playback": { "kind": "hls", "url": "https://cctv-jsc.balitower.co.id:8011/Kuningan-Barat-003-705052_2/index.m3u8", "embedUrl": "https://cctv-jsc.balitower.co.id:8011/Kuningan-Barat-003-705052_2/embed.html?proto=hls", "corsCapture": "unknown", "checkedAt": null, "aiEligible": true },
+          "id": "705052-cctv-2", "label": "CCTV-2", "embedUrl": "https://jakcctv.jakarta.go.id/Kuningan-Barat-003-705052_2/embed.html?proto=hls", "sourceUrl": "https://jakcctv.jakarta.go.id/Kuningan-Barat-003-705052_2/embed.html?proto=hls",
+          "playback": { "kind": "hls", "url": "https://jakcctv.jakarta.go.id/Kuningan-Barat-003-705052_2/index.m3u8", "embedUrl": "https://jakcctv.jakarta.go.id/Kuningan-Barat-003-705052_2/embed.html?proto=hls", "corsCapture": "unknown", "checkedAt": null, "aiEligible": true },
           "coordinates": { "lat": -6.230952018492666, "lng": 106.81987550420907, "source": "manual" }, "roadName": "Jl. Gatot Subroto"
         },
         {
-          "id": "705052-cctv-3", "label": "CCTV-3", "embedUrl": "https://cctv-jsc.balitower.co.id:8011/Kuningan-Barat-003-705052_3/embed.html?proto=hls", "sourceUrl": "https://cctv-jsc.balitower.co.id:8011/Kuningan-Barat-003-705052_3/embed.html?proto=hls",
-          "playback": { "kind": "hls", "url": "https://cctv-jsc.balitower.co.id:8011/Kuningan-Barat-003-705052_3/index.m3u8", "embedUrl": "https://cctv-jsc.balitower.co.id:8011/Kuningan-Barat-003-705052_3/embed.html?proto=hls", "corsCapture": "unknown", "checkedAt": null, "aiEligible": true },
+          "id": "705052-cctv-3", "label": "CCTV-3", "embedUrl": "https://jakcctv.jakarta.go.id/Kuningan-Barat-003-705052_3/embed.html?proto=hls", "sourceUrl": "https://jakcctv.jakarta.go.id/Kuningan-Barat-003-705052_3/embed.html?proto=hls",
+          "playback": { "kind": "hls", "url": "https://jakcctv.jakarta.go.id/Kuningan-Barat-003-705052_3/index.m3u8", "embedUrl": "https://jakcctv.jakarta.go.id/Kuningan-Barat-003-705052_3/embed.html?proto=hls", "corsCapture": "unknown", "checkedAt": null, "aiEligible": true },
           "coordinates": { "lat": -6.230952018492666, "lng": 106.81987550420907, "source": "manual" }, "roadName": "Jl. Gatot Subroto"
         },
         {
-          "id": "705052-cctv-4", "label": "CCTV-4", "embedUrl": "https://cctv-jsc.balitower.co.id:8011/Kuningan-Barat-003-705052_4/embed.html?proto=hls", "sourceUrl": "https://cctv-jsc.balitower.co.id:8011/Kuningan-Barat-003-705052_4/embed.html?proto=hls",
-          "playback": { "kind": "hls", "url": "https://cctv-jsc.balitower.co.id:8011/Kuningan-Barat-003-705052_4/index.m3u8", "embedUrl": "https://cctv-jsc.balitower.co.id:8011/Kuningan-Barat-003-705052_4/embed.html?proto=hls", "corsCapture": "unknown", "checkedAt": null, "aiEligible": true },
+          "id": "705052-cctv-4", "label": "CCTV-4", "embedUrl": "https://jakcctv.jakarta.go.id/Kuningan-Barat-003-705052_4/embed.html?proto=hls", "sourceUrl": "https://jakcctv.jakarta.go.id/Kuningan-Barat-003-705052_4/embed.html?proto=hls",
+          "playback": { "kind": "hls", "url": "https://jakcctv.jakarta.go.id/Kuningan-Barat-003-705052_4/index.m3u8", "embedUrl": "https://jakcctv.jakarta.go.id/Kuningan-Barat-003-705052_4/embed.html?proto=hls", "corsCapture": "unknown", "checkedAt": null, "aiEligible": true },
           "coordinates": { "lat": -6.230952018492666, "lng": 106.81987550420907, "source": "manual" }, "roadName": "Jl. Gatot Subroto"
         }
       ],
@@ -1957,43 +1957,43 @@
       "searchText": "700470 gelora 017 tanah abang bali tower cctv 2 cctv 3 cctv 4 cctv 5 cctv 6 cctv 7 cctv 8 cctv 9 depan pintu 10 gbk gerbang pemuda",
       "channels": [
         {
-          "id": "700470-cctv-2", "label": "CCTV-2", "embedUrl": "https://cctv-jsc.balitower.co.id:8011/Gelora-017-700470_2/embed.html?proto=hls", "sourceUrl": "https://cctv-jsc.balitower.co.id:8011/Gelora-017-700470_2/embed.html?proto=hls",
-          "playback": { "kind": "hls", "url": "https://cctv-jsc.balitower.co.id:8011/Gelora-017-700470_2/index.m3u8", "embedUrl": "https://cctv-jsc.balitower.co.id:8011/Gelora-017-700470_2/embed.html?proto=hls", "corsCapture": "unknown", "checkedAt": null, "aiEligible": true },
+          "id": "700470-cctv-2", "label": "CCTV-2", "embedUrl": "https://jakcctv.jakarta.go.id/Gelora-017-700470_2/embed.html?proto=hls", "sourceUrl": "https://jakcctv.jakarta.go.id/Gelora-017-700470_2/embed.html?proto=hls",
+          "playback": { "kind": "hls", "url": "https://jakcctv.jakarta.go.id/Gelora-017-700470_2/index.m3u8", "embedUrl": "https://jakcctv.jakarta.go.id/Gelora-017-700470_2/embed.html?proto=hls", "corsCapture": "unknown", "checkedAt": null, "aiEligible": true },
           "coordinates": { "lat": -6.213296256433735, "lng": 106.80241084160305, "source": "manual" }, "roadName": "Jl. Gerbang Pemuda"
         },
         {
-          "id": "700470-cctv-3", "label": "CCTV-3", "embedUrl": "https://cctv-jsc.balitower.co.id:8011/Gelora-017-700470_3/embed.html?proto=hls", "sourceUrl": "https://cctv-jsc.balitower.co.id:8011/Gelora-017-700470_3/embed.html?proto=hls",
-          "playback": { "kind": "hls", "url": "https://cctv-jsc.balitower.co.id:8011/Gelora-017-700470_3/index.m3u8", "embedUrl": "https://cctv-jsc.balitower.co.id:8011/Gelora-017-700470_3/embed.html?proto=hls", "corsCapture": "unknown", "checkedAt": null, "aiEligible": true },
+          "id": "700470-cctv-3", "label": "CCTV-3", "embedUrl": "https://jakcctv.jakarta.go.id/Gelora-017-700470_3/embed.html?proto=hls", "sourceUrl": "https://jakcctv.jakarta.go.id/Gelora-017-700470_3/embed.html?proto=hls",
+          "playback": { "kind": "hls", "url": "https://jakcctv.jakarta.go.id/Gelora-017-700470_3/index.m3u8", "embedUrl": "https://jakcctv.jakarta.go.id/Gelora-017-700470_3/embed.html?proto=hls", "corsCapture": "unknown", "checkedAt": null, "aiEligible": true },
           "coordinates": { "lat": -6.213296256433735, "lng": 106.80241084160305, "source": "manual" }, "roadName": "Jl. Gerbang Pemuda"
         },
         {
-          "id": "700470-cctv-4", "label": "CCTV-4", "embedUrl": "https://cctv-jsc.balitower.co.id:8011/Gelora-017-700470_4/embed.html?proto=hls", "sourceUrl": "https://cctv-jsc.balitower.co.id:8011/Gelora-017-700470_4/embed.html?proto=hls",
-          "playback": { "kind": "hls", "url": "https://cctv-jsc.balitower.co.id:8011/Gelora-017-700470_4/index.m3u8", "embedUrl": "https://cctv-jsc.balitower.co.id:8011/Gelora-017-700470_4/embed.html?proto=hls", "corsCapture": "unknown", "checkedAt": null, "aiEligible": true },
+          "id": "700470-cctv-4", "label": "CCTV-4", "embedUrl": "https://jakcctv.jakarta.go.id/Gelora-017-700470_4/embed.html?proto=hls", "sourceUrl": "https://jakcctv.jakarta.go.id/Gelora-017-700470_4/embed.html?proto=hls",
+          "playback": { "kind": "hls", "url": "https://jakcctv.jakarta.go.id/Gelora-017-700470_4/index.m3u8", "embedUrl": "https://jakcctv.jakarta.go.id/Gelora-017-700470_4/embed.html?proto=hls", "corsCapture": "unknown", "checkedAt": null, "aiEligible": true },
           "coordinates": { "lat": -6.213296256433735, "lng": 106.80241084160305, "source": "manual" }, "roadName": "Jl. Gerbang Pemuda"
         },
         {
-          "id": "700470-cctv-5", "label": "CCTV-5", "embedUrl": "https://cctv-jsc.balitower.co.id:8011/Gelora-017-700470_5/embed.html?proto=hls", "sourceUrl": "https://cctv-jsc.balitower.co.id:8011/Gelora-017-700470_5/embed.html?proto=hls",
-          "playback": { "kind": "hls", "url": "https://cctv-jsc.balitower.co.id:8011/Gelora-017-700470_5/index.m3u8", "embedUrl": "https://cctv-jsc.balitower.co.id:8011/Gelora-017-700470_5/embed.html?proto=hls", "corsCapture": "unknown", "checkedAt": null, "aiEligible": true },
+          "id": "700470-cctv-5", "label": "CCTV-5", "embedUrl": "https://jakcctv.jakarta.go.id/Gelora-017-700470_5/embed.html?proto=hls", "sourceUrl": "https://jakcctv.jakarta.go.id/Gelora-017-700470_5/embed.html?proto=hls",
+          "playback": { "kind": "hls", "url": "https://jakcctv.jakarta.go.id/Gelora-017-700470_5/index.m3u8", "embedUrl": "https://jakcctv.jakarta.go.id/Gelora-017-700470_5/embed.html?proto=hls", "corsCapture": "unknown", "checkedAt": null, "aiEligible": true },
           "coordinates": { "lat": -6.213296256433735, "lng": 106.80241084160305, "source": "manual" }, "roadName": "Jl. Gerbang Pemuda"
         },
         {
-          "id": "700470-cctv-6", "label": "CCTV-6", "embedUrl": "https://cctv-jsc.balitower.co.id:8011/Gelora-017-700470_6/embed.html?proto=hls", "sourceUrl": "https://cctv-jsc.balitower.co.id:8011/Gelora-017-700470_6/embed.html?proto=hls",
-          "playback": { "kind": "hls", "url": "https://cctv-jsc.balitower.co.id:8011/Gelora-017-700470_6/index.m3u8", "embedUrl": "https://cctv-jsc.balitower.co.id:8011/Gelora-017-700470_6/embed.html?proto=hls", "corsCapture": "unknown", "checkedAt": null, "aiEligible": true },
+          "id": "700470-cctv-6", "label": "CCTV-6", "embedUrl": "https://jakcctv.jakarta.go.id/Gelora-017-700470_6/embed.html?proto=hls", "sourceUrl": "https://jakcctv.jakarta.go.id/Gelora-017-700470_6/embed.html?proto=hls",
+          "playback": { "kind": "hls", "url": "https://jakcctv.jakarta.go.id/Gelora-017-700470_6/index.m3u8", "embedUrl": "https://jakcctv.jakarta.go.id/Gelora-017-700470_6/embed.html?proto=hls", "corsCapture": "unknown", "checkedAt": null, "aiEligible": true },
           "coordinates": { "lat": -6.213296256433735, "lng": 106.80241084160305, "source": "manual" }, "roadName": "Jl. Gerbang Pemuda"
         },
         {
-          "id": "700470-cctv-7", "label": "CCTV-7", "embedUrl": "https://cctv-jsc.balitower.co.id:8011/Gelora-017-700470_7/embed.html?proto=hls", "sourceUrl": "https://cctv-jsc.balitower.co.id:8011/Gelora-017-700470_7/embed.html?proto=hls",
-          "playback": { "kind": "hls", "url": "https://cctv-jsc.balitower.co.id:8011/Gelora-017-700470_7/index.m3u8", "embedUrl": "https://cctv-jsc.balitower.co.id:8011/Gelora-017-700470_7/embed.html?proto=hls", "corsCapture": "unknown", "checkedAt": null, "aiEligible": true },
+          "id": "700470-cctv-7", "label": "CCTV-7", "embedUrl": "https://jakcctv.jakarta.go.id/Gelora-017-700470_7/embed.html?proto=hls", "sourceUrl": "https://jakcctv.jakarta.go.id/Gelora-017-700470_7/embed.html?proto=hls",
+          "playback": { "kind": "hls", "url": "https://jakcctv.jakarta.go.id/Gelora-017-700470_7/index.m3u8", "embedUrl": "https://jakcctv.jakarta.go.id/Gelora-017-700470_7/embed.html?proto=hls", "corsCapture": "unknown", "checkedAt": null, "aiEligible": true },
           "coordinates": { "lat": -6.213296256433735, "lng": 106.80241084160305, "source": "manual" }, "roadName": "Jl. Gerbang Pemuda"
         },
         {
-          "id": "700470-cctv-8", "label": "CCTV-8", "embedUrl": "https://cctv-jsc.balitower.co.id:8011/Gelora-017-700470_8/embed.html?proto=hls", "sourceUrl": "https://cctv-jsc.balitower.co.id:8011/Gelora-017-700470_8/embed.html?proto=hls",
-          "playback": { "kind": "hls", "url": "https://cctv-jsc.balitower.co.id:8011/Gelora-017-700470_8/index.m3u8", "embedUrl": "https://cctv-jsc.balitower.co.id:8011/Gelora-017-700470_8/embed.html?proto=hls", "corsCapture": "unknown", "checkedAt": null, "aiEligible": true },
+          "id": "700470-cctv-8", "label": "CCTV-8", "embedUrl": "https://jakcctv.jakarta.go.id/Gelora-017-700470_8/embed.html?proto=hls", "sourceUrl": "https://jakcctv.jakarta.go.id/Gelora-017-700470_8/embed.html?proto=hls",
+          "playback": { "kind": "hls", "url": "https://jakcctv.jakarta.go.id/Gelora-017-700470_8/index.m3u8", "embedUrl": "https://jakcctv.jakarta.go.id/Gelora-017-700470_8/embed.html?proto=hls", "corsCapture": "unknown", "checkedAt": null, "aiEligible": true },
           "coordinates": { "lat": -6.213296256433735, "lng": 106.80241084160305, "source": "manual" }, "roadName": "Jl. Gerbang Pemuda"
         },
         {
-          "id": "700470-cctv-9", "label": "CCTV-9", "embedUrl": "https://cctv-jsc.balitower.co.id:8011/Gelora-017-700470_9/embed.html?proto=hls", "sourceUrl": "https://cctv-jsc.balitower.co.id:8011/Gelora-017-700470_9/embed.html?proto=hls",
-          "playback": { "kind": "hls", "url": "https://cctv-jsc.balitower.co.id:8011/Gelora-017-700470_9/index.m3u8", "embedUrl": "https://cctv-jsc.balitower.co.id:8011/Gelora-017-700470_9/embed.html?proto=hls", "corsCapture": "unknown", "checkedAt": null, "aiEligible": true },
+          "id": "700470-cctv-9", "label": "CCTV-9", "embedUrl": "https://jakcctv.jakarta.go.id/Gelora-017-700470_9/embed.html?proto=hls", "sourceUrl": "https://jakcctv.jakarta.go.id/Gelora-017-700470_9/embed.html?proto=hls",
+          "playback": { "kind": "hls", "url": "https://jakcctv.jakarta.go.id/Gelora-017-700470_9/index.m3u8", "embedUrl": "https://jakcctv.jakarta.go.id/Gelora-017-700470_9/embed.html?proto=hls", "corsCapture": "unknown", "checkedAt": null, "aiEligible": true },
           "coordinates": { "lat": -6.213296256433735, "lng": 106.80241084160305, "source": "manual" }, "roadName": "Jl. Gerbang Pemuda"
         }
       ],
@@ -2003,34 +2003,34 @@
     {
       "id": "700173", "name": "Bendungan Hilir Depan Mori Tower", "normalizedName": "bendungan hilir depan mori tower", "district": "Tanah Abang", "areaCode": null, "agency": "Bali Tower", "provider": "Bali Tower", "address": "Jl. Jenderal Sudirman, depan Mori Tower", "catalogSource": "jakarta-public",
       "coordinates": { "lat": -6.2163870402820525, "lng": 106.81616566357793, "source": "manual" }, "searchText": "700173 bendungan hilir 013 depan mori tower jl jenderal sudirman tanah abang bali tower cctv 2 cctv 3", "channels": [
-        { "id": "700173-cctv-3", "label": "CCTV-3", "embedUrl": "https://cctv-jsc.balitower.co.id:8011/Bendungan-Hilir-013-700173_3/embed.html?proto=hls", "sourceUrl": "https://cctv-jsc.balitower.co.id:8011/Bendungan-Hilir-013-700173_3/embed.html?proto=hls", "playback": { "kind": "hls", "url": "https://cctv-jsc.balitower.co.id:8011/Bendungan-Hilir-013-700173_3/index.m3u8", "embedUrl": "https://cctv-jsc.balitower.co.id:8011/Bendungan-Hilir-013-700173_3/embed.html?proto=hls", "corsCapture": "unknown", "checkedAt": null, "aiEligible": true }, "coordinates": { "lat": -6.2163870402820525, "lng": 106.81616566357793, "source": "manual" }, "roadName": "Jl. Jenderal Sudirman" },
-        { "id": "700173-cctv-2", "label": "CCTV-2", "embedUrl": "https://cctv-jsc.balitower.co.id:8011/Bendungan-Hilir-013-700173_2/embed.html?proto=hls", "sourceUrl": "https://cctv-jsc.balitower.co.id:8011/Bendungan-Hilir-013-700173_2/embed.html?proto=hls", "playback": { "kind": "hls", "url": "https://cctv-jsc.balitower.co.id:8011/Bendungan-Hilir-013-700173_2/index.m3u8", "embedUrl": "https://cctv-jsc.balitower.co.id:8011/Bendungan-Hilir-013-700173_2/embed.html?proto=hls", "corsCapture": "unknown", "checkedAt": null, "aiEligible": true }, "coordinates": { "lat": -6.2163870402820525, "lng": 106.81616566357793, "source": "manual" }, "roadName": "Jl. Jenderal Sudirman" }
+        { "id": "700173-cctv-3", "label": "CCTV-3", "embedUrl": "https://jakcctv.jakarta.go.id/Bendungan-Hilir-013-700173_3/embed.html?proto=hls", "sourceUrl": "https://jakcctv.jakarta.go.id/Bendungan-Hilir-013-700173_3/embed.html?proto=hls", "playback": { "kind": "hls", "url": "https://jakcctv.jakarta.go.id/Bendungan-Hilir-013-700173_3/index.m3u8", "embedUrl": "https://jakcctv.jakarta.go.id/Bendungan-Hilir-013-700173_3/embed.html?proto=hls", "corsCapture": "unknown", "checkedAt": null, "aiEligible": true }, "coordinates": { "lat": -6.2163870402820525, "lng": 106.81616566357793, "source": "manual" }, "roadName": "Jl. Jenderal Sudirman" },
+        { "id": "700173-cctv-2", "label": "CCTV-2", "embedUrl": "https://jakcctv.jakarta.go.id/Bendungan-Hilir-013-700173_2/embed.html?proto=hls", "sourceUrl": "https://jakcctv.jakarta.go.id/Bendungan-Hilir-013-700173_2/embed.html?proto=hls", "playback": { "kind": "hls", "url": "https://jakcctv.jakarta.go.id/Bendungan-Hilir-013-700173_2/index.m3u8", "embedUrl": "https://jakcctv.jakarta.go.id/Bendungan-Hilir-013-700173_2/embed.html?proto=hls", "corsCapture": "unknown", "checkedAt": null, "aiEligible": true }, "coordinates": { "lat": -6.2163870402820525, "lng": 106.81616566357793, "source": "manual" }, "roadName": "Jl. Jenderal Sudirman" }
       ], "sourceName": "Bendungan Hilir 013", "roadName": "Jl. Jenderal Sudirman"
     },
     {
       "id": "700084", "name": "Karet Tengsin", "normalizedName": "karet tengsin", "district": "Tanah Abang", "areaCode": null, "agency": "Bali Tower", "provider": "Bali Tower", "address": "Jl. K.H. Mas Mansyur", "catalogSource": "jakarta-public",
       "coordinates": { "lat": -6.214331709502461, "lng": 106.8180577186803, "source": "manual" }, "searchText": "700084 karet tengsin 003 jl k h mas mansyur tanah abang bali tower cctv 1 cctv 2 cctv 4", "channels": [
-        { "id": "700084-cctv-1", "label": "CCTV-1", "embedUrl": "https://cctv-jsc.balitower.co.id:8011/Karet-Tengsin-003-700084_1/embed.html?proto=hls", "sourceUrl": "https://cctv-jsc.balitower.co.id:8011/Karet-Tengsin-003-700084_1/embed.html?proto=hls", "playback": { "kind": "hls", "url": "https://cctv-jsc.balitower.co.id:8011/Karet-Tengsin-003-700084_1/index.m3u8", "embedUrl": "https://cctv-jsc.balitower.co.id:8011/Karet-Tengsin-003-700084_1/embed.html?proto=hls", "corsCapture": "unknown", "checkedAt": null, "aiEligible": true }, "coordinates": { "lat": -6.214331709502461, "lng": 106.8180577186803, "source": "manual" }, "roadName": "Jl. K.H. Mas Mansyur" },
-        { "id": "700084-cctv-2", "label": "CCTV-2", "embedUrl": "https://cctv-jsc.balitower.co.id:8011/Karet-Tengsin-003-700084_2/embed.html?proto=hls", "sourceUrl": "https://cctv-jsc.balitower.co.id:8011/Karet-Tengsin-003-700084_2/embed.html?proto=hls", "playback": { "kind": "hls", "url": "https://cctv-jsc.balitower.co.id:8011/Karet-Tengsin-003-700084_2/index.m3u8", "embedUrl": "https://cctv-jsc.balitower.co.id:8011/Karet-Tengsin-003-700084_2/embed.html?proto=hls", "corsCapture": "unknown", "checkedAt": null, "aiEligible": true }, "coordinates": { "lat": -6.214331709502461, "lng": 106.8180577186803, "source": "manual" }, "roadName": "Jl. K.H. Mas Mansyur" },
-        { "id": "700084-cctv-4", "label": "CCTV-4", "embedUrl": "https://cctv-jsc.balitower.co.id:8011/Karet-Tengsin-003-700084_4/embed.html?proto=hls", "sourceUrl": "https://cctv-jsc.balitower.co.id:8011/Karet-Tengsin-003-700084_4/embed.html?proto=hls", "playback": { "kind": "hls", "url": "https://cctv-jsc.balitower.co.id:8011/Karet-Tengsin-003-700084_4/index.m3u8", "embedUrl": "https://cctv-jsc.balitower.co.id:8011/Karet-Tengsin-003-700084_4/embed.html?proto=hls", "corsCapture": "unknown", "checkedAt": null, "aiEligible": true }, "coordinates": { "lat": -6.214331709502461, "lng": 106.8180577186803, "source": "manual" }, "roadName": "Jl. K.H. Mas Mansyur" }
+        { "id": "700084-cctv-1", "label": "CCTV-1", "embedUrl": "https://jakcctv.jakarta.go.id/Karet-Tengsin-003-700084_1/embed.html?proto=hls", "sourceUrl": "https://jakcctv.jakarta.go.id/Karet-Tengsin-003-700084_1/embed.html?proto=hls", "playback": { "kind": "hls", "url": "https://jakcctv.jakarta.go.id/Karet-Tengsin-003-700084_1/index.m3u8", "embedUrl": "https://jakcctv.jakarta.go.id/Karet-Tengsin-003-700084_1/embed.html?proto=hls", "corsCapture": "unknown", "checkedAt": null, "aiEligible": true }, "coordinates": { "lat": -6.214331709502461, "lng": 106.8180577186803, "source": "manual" }, "roadName": "Jl. K.H. Mas Mansyur" },
+        { "id": "700084-cctv-2", "label": "CCTV-2", "embedUrl": "https://jakcctv.jakarta.go.id/Karet-Tengsin-003-700084_2/embed.html?proto=hls", "sourceUrl": "https://jakcctv.jakarta.go.id/Karet-Tengsin-003-700084_2/embed.html?proto=hls", "playback": { "kind": "hls", "url": "https://jakcctv.jakarta.go.id/Karet-Tengsin-003-700084_2/index.m3u8", "embedUrl": "https://jakcctv.jakarta.go.id/Karet-Tengsin-003-700084_2/embed.html?proto=hls", "corsCapture": "unknown", "checkedAt": null, "aiEligible": true }, "coordinates": { "lat": -6.214331709502461, "lng": 106.8180577186803, "source": "manual" }, "roadName": "Jl. K.H. Mas Mansyur" },
+        { "id": "700084-cctv-4", "label": "CCTV-4", "embedUrl": "https://jakcctv.jakarta.go.id/Karet-Tengsin-003-700084_4/embed.html?proto=hls", "sourceUrl": "https://jakcctv.jakarta.go.id/Karet-Tengsin-003-700084_4/embed.html?proto=hls", "playback": { "kind": "hls", "url": "https://jakcctv.jakarta.go.id/Karet-Tengsin-003-700084_4/index.m3u8", "embedUrl": "https://jakcctv.jakarta.go.id/Karet-Tengsin-003-700084_4/embed.html?proto=hls", "corsCapture": "unknown", "checkedAt": null, "aiEligible": true }, "coordinates": { "lat": -6.214331709502461, "lng": 106.8180577186803, "source": "manual" }, "roadName": "Jl. K.H. Mas Mansyur" }
       ], "sourceName": "Karet Tengsin 003", "roadName": "Jl. K.H. Mas Mansyur"
     },
     {
       "id": "700083", "name": "MRT Setiabudi", "normalizedName": "mrt setiabudi", "district": "Setiabudi", "areaCode": null, "agency": "Bali Tower", "provider": "Bali Tower", "address": "Jl. Jenderal Sudirman, MRT Setiabudi", "catalogSource": "jakarta-public",
       "coordinates": { "lat": -6.208922500957344, "lng": 106.8213477063956, "source": "manual" }, "searchText": "700083 karet tengsin 002 mrt setiabudi jl jenderal sudirman setiabudi bali tower cctv 1 cctv 2 cctv 3 cctv 4", "channels": [
-        { "id": "700083-cctv-1", "label": "CCTV-1", "embedUrl": "https://cctv-jsc.balitower.co.id:8011/Karet-Tengsin-002-700083_1/embed.html?proto=hls", "sourceUrl": "https://cctv-jsc.balitower.co.id:8011/Karet-Tengsin-002-700083_1/embed.html?proto=hls", "playback": { "kind": "hls", "url": "https://cctv-jsc.balitower.co.id:8011/Karet-Tengsin-002-700083_1/index.m3u8", "embedUrl": "https://cctv-jsc.balitower.co.id:8011/Karet-Tengsin-002-700083_1/embed.html?proto=hls", "corsCapture": "unknown", "checkedAt": null, "aiEligible": true }, "coordinates": { "lat": -6.208922500957344, "lng": 106.8213477063956, "source": "manual" }, "roadName": "Jl. Jenderal Sudirman" },
-        { "id": "700083-cctv-2", "label": "CCTV-2", "embedUrl": "https://cctv-jsc.balitower.co.id:8011/Karet-Tengsin-002-700083_2/embed.html?proto=hls", "sourceUrl": "https://cctv-jsc.balitower.co.id:8011/Karet-Tengsin-002-700083_2/embed.html?proto=hls", "playback": { "kind": "hls", "url": "https://cctv-jsc.balitower.co.id:8011/Karet-Tengsin-002-700083_2/index.m3u8", "embedUrl": "https://cctv-jsc.balitower.co.id:8011/Karet-Tengsin-002-700083_2/embed.html?proto=hls", "corsCapture": "unknown", "checkedAt": null, "aiEligible": true }, "coordinates": { "lat": -6.208922500957344, "lng": 106.8213477063956, "source": "manual" }, "roadName": "Jl. Jenderal Sudirman" },
-        { "id": "700083-cctv-3", "label": "CCTV-3", "embedUrl": "https://cctv-jsc.balitower.co.id:8011/Karet-Tengsin-002-700083_3/embed.html?proto=hls", "sourceUrl": "https://cctv-jsc.balitower.co.id:8011/Karet-Tengsin-002-700083_3/embed.html?proto=hls", "playback": { "kind": "hls", "url": "https://cctv-jsc.balitower.co.id:8011/Karet-Tengsin-002-700083_3/index.m3u8", "embedUrl": "https://cctv-jsc.balitower.co.id:8011/Karet-Tengsin-002-700083_3/embed.html?proto=hls", "corsCapture": "unknown", "checkedAt": null, "aiEligible": true }, "coordinates": { "lat": -6.208922500957344, "lng": 106.8213477063956, "source": "manual" }, "roadName": "Jl. Jenderal Sudirman" },
-        { "id": "700083-cctv-4", "label": "CCTV-4", "embedUrl": "https://cctv-jsc.balitower.co.id:8011/Karet-Tengsin-002-700083_4/embed.html?proto=hls", "sourceUrl": "https://cctv-jsc.balitower.co.id:8011/Karet-Tengsin-002-700083_4/embed.html?proto=hls", "playback": { "kind": "hls", "url": "https://cctv-jsc.balitower.co.id:8011/Karet-Tengsin-002-700083_4/index.m3u8", "embedUrl": "https://cctv-jsc.balitower.co.id:8011/Karet-Tengsin-002-700083_4/embed.html?proto=hls", "corsCapture": "unknown", "checkedAt": null, "aiEligible": true }, "coordinates": { "lat": -6.208922500957344, "lng": 106.8213477063956, "source": "manual" }, "roadName": "Jl. Jenderal Sudirman" }
+        { "id": "700083-cctv-1", "label": "CCTV-1", "embedUrl": "https://jakcctv.jakarta.go.id/Karet-Tengsin-002-700083_1/embed.html?proto=hls", "sourceUrl": "https://jakcctv.jakarta.go.id/Karet-Tengsin-002-700083_1/embed.html?proto=hls", "playback": { "kind": "hls", "url": "https://jakcctv.jakarta.go.id/Karet-Tengsin-002-700083_1/index.m3u8", "embedUrl": "https://jakcctv.jakarta.go.id/Karet-Tengsin-002-700083_1/embed.html?proto=hls", "corsCapture": "unknown", "checkedAt": null, "aiEligible": true }, "coordinates": { "lat": -6.208922500957344, "lng": 106.8213477063956, "source": "manual" }, "roadName": "Jl. Jenderal Sudirman" },
+        { "id": "700083-cctv-2", "label": "CCTV-2", "embedUrl": "https://jakcctv.jakarta.go.id/Karet-Tengsin-002-700083_2/embed.html?proto=hls", "sourceUrl": "https://jakcctv.jakarta.go.id/Karet-Tengsin-002-700083_2/embed.html?proto=hls", "playback": { "kind": "hls", "url": "https://jakcctv.jakarta.go.id/Karet-Tengsin-002-700083_2/index.m3u8", "embedUrl": "https://jakcctv.jakarta.go.id/Karet-Tengsin-002-700083_2/embed.html?proto=hls", "corsCapture": "unknown", "checkedAt": null, "aiEligible": true }, "coordinates": { "lat": -6.208922500957344, "lng": 106.8213477063956, "source": "manual" }, "roadName": "Jl. Jenderal Sudirman" },
+        { "id": "700083-cctv-3", "label": "CCTV-3", "embedUrl": "https://jakcctv.jakarta.go.id/Karet-Tengsin-002-700083_3/embed.html?proto=hls", "sourceUrl": "https://jakcctv.jakarta.go.id/Karet-Tengsin-002-700083_3/embed.html?proto=hls", "playback": { "kind": "hls", "url": "https://jakcctv.jakarta.go.id/Karet-Tengsin-002-700083_3/index.m3u8", "embedUrl": "https://jakcctv.jakarta.go.id/Karet-Tengsin-002-700083_3/embed.html?proto=hls", "corsCapture": "unknown", "checkedAt": null, "aiEligible": true }, "coordinates": { "lat": -6.208922500957344, "lng": 106.8213477063956, "source": "manual" }, "roadName": "Jl. Jenderal Sudirman" },
+        { "id": "700083-cctv-4", "label": "CCTV-4", "embedUrl": "https://jakcctv.jakarta.go.id/Karet-Tengsin-002-700083_4/embed.html?proto=hls", "sourceUrl": "https://jakcctv.jakarta.go.id/Karet-Tengsin-002-700083_4/embed.html?proto=hls", "playback": { "kind": "hls", "url": "https://jakcctv.jakarta.go.id/Karet-Tengsin-002-700083_4/index.m3u8", "embedUrl": "https://jakcctv.jakarta.go.id/Karet-Tengsin-002-700083_4/embed.html?proto=hls", "corsCapture": "unknown", "checkedAt": null, "aiEligible": true }, "coordinates": { "lat": -6.208922500957344, "lng": 106.8213477063956, "source": "manual" }, "roadName": "Jl. Jenderal Sudirman" }
       ], "sourceName": "Karet Tengsin 002", "roadName": "Jl. Jenderal Sudirman"
     },
     {
       "id": "601141", "name": "MP Karet Kuningan 003", "normalizedName": "mp karet kuningan 003", "district": "Setiabudi", "areaCode": null, "agency": "Bali Tower", "provider": "Bali Tower", "address": "Jl. H.R. Rasuna Said, dekat Gedung KPK", "catalogSource": "jakarta-public",
       "coordinates": { "lat": -6.211348178833958, "lng": 106.83067062651666, "source": "manual" }, "searchText": "601141 mp karet kuningan 003 jl h r rasuna said dekat gedung kpk setiabudi bali tower cctv 1 cctv 2 cctv 3 cctv 4", "channels": [
-        { "id": "601141-cctv-1", "label": "CCTV-1", "embedUrl": "https://cctv-jsc.balitower.co.id:8011/Karet-Kuningan-001-MP-601141_1/embed.html?proto=hls", "sourceUrl": "https://cctv-jsc.balitower.co.id:8011/Karet-Kuningan-001-MP-601141_1/embed.html?proto=hls", "playback": { "kind": "hls", "url": "https://cctv-jsc.balitower.co.id:8011/Karet-Kuningan-001-MP-601141_1/index.m3u8", "embedUrl": "https://cctv-jsc.balitower.co.id:8011/Karet-Kuningan-001-MP-601141_1/embed.html?proto=hls", "corsCapture": "unknown", "checkedAt": null, "aiEligible": true }, "coordinates": { "lat": -6.211348178833958, "lng": 106.83067062651666, "source": "manual" }, "roadName": "Jl. H.R. Rasuna Said" },
-        { "id": "601141-cctv-2", "label": "CCTV-2", "embedUrl": "https://cctv-jsc.balitower.co.id:8011/Karet-Kuningan-001-MP-601141_2/embed.html?proto=hls", "sourceUrl": "https://cctv-jsc.balitower.co.id:8011/Karet-Kuningan-001-MP-601141_2/embed.html?proto=hls", "playback": { "kind": "hls", "url": "https://cctv-jsc.balitower.co.id:8011/Karet-Kuningan-001-MP-601141_2/index.m3u8", "embedUrl": "https://cctv-jsc.balitower.co.id:8011/Karet-Kuningan-001-MP-601141_2/embed.html?proto=hls", "corsCapture": "unknown", "checkedAt": null, "aiEligible": true }, "coordinates": { "lat": -6.211348178833958, "lng": 106.83067062651666, "source": "manual" }, "roadName": "Jl. H.R. Rasuna Said" },
-        { "id": "601141-cctv-3", "label": "CCTV-3", "embedUrl": "https://cctv-jsc.balitower.co.id:8011/Karet-Kuningan-001-MP-601141_3/embed.html?proto=hls", "sourceUrl": "https://cctv-jsc.balitower.co.id:8011/Karet-Kuningan-001-MP-601141_3/embed.html?proto=hls", "playback": { "kind": "hls", "url": "https://cctv-jsc.balitower.co.id:8011/Karet-Kuningan-001-MP-601141_3/index.m3u8", "embedUrl": "https://cctv-jsc.balitower.co.id:8011/Karet-Kuningan-001-MP-601141_3/embed.html?proto=hls", "corsCapture": "unknown", "checkedAt": null, "aiEligible": true }, "coordinates": { "lat": -6.211348178833958, "lng": 106.83067062651666, "source": "manual" }, "roadName": "Jl. H.R. Rasuna Said" },
-        { "id": "601141-cctv-4", "label": "CCTV-4", "embedUrl": "https://cctv-jsc.balitower.co.id:8011/Karet-Kuningan-001-MP-601141_4/embed.html?proto=hls", "sourceUrl": "https://cctv-jsc.balitower.co.id:8011/Karet-Kuningan-001-MP-601141_4/embed.html?proto=hls", "playback": { "kind": "hls", "url": "https://cctv-jsc.balitower.co.id:8011/Karet-Kuningan-001-MP-601141_4/index.m3u8", "embedUrl": "https://cctv-jsc.balitower.co.id:8011/Karet-Kuningan-001-MP-601141_4/embed.html?proto=hls", "corsCapture": "unknown", "checkedAt": null, "aiEligible": true }, "coordinates": { "lat": -6.211348178833958, "lng": 106.83067062651666, "source": "manual" }, "roadName": "Jl. H.R. Rasuna Said" }
+        { "id": "601141-cctv-1", "label": "CCTV-1", "embedUrl": "https://jakcctv.jakarta.go.id/Karet-Kuningan-001-MP-601141_1/embed.html?proto=hls", "sourceUrl": "https://jakcctv.jakarta.go.id/Karet-Kuningan-001-MP-601141_1/embed.html?proto=hls", "playback": { "kind": "hls", "url": "https://jakcctv.jakarta.go.id/Karet-Kuningan-001-MP-601141_1/index.m3u8", "embedUrl": "https://jakcctv.jakarta.go.id/Karet-Kuningan-001-MP-601141_1/embed.html?proto=hls", "corsCapture": "unknown", "checkedAt": null, "aiEligible": true }, "coordinates": { "lat": -6.211348178833958, "lng": 106.83067062651666, "source": "manual" }, "roadName": "Jl. H.R. Rasuna Said" },
+        { "id": "601141-cctv-2", "label": "CCTV-2", "embedUrl": "https://jakcctv.jakarta.go.id/Karet-Kuningan-001-MP-601141_2/embed.html?proto=hls", "sourceUrl": "https://jakcctv.jakarta.go.id/Karet-Kuningan-001-MP-601141_2/embed.html?proto=hls", "playback": { "kind": "hls", "url": "https://jakcctv.jakarta.go.id/Karet-Kuningan-001-MP-601141_2/index.m3u8", "embedUrl": "https://jakcctv.jakarta.go.id/Karet-Kuningan-001-MP-601141_2/embed.html?proto=hls", "corsCapture": "unknown", "checkedAt": null, "aiEligible": true }, "coordinates": { "lat": -6.211348178833958, "lng": 106.83067062651666, "source": "manual" }, "roadName": "Jl. H.R. Rasuna Said" },
+        { "id": "601141-cctv-3", "label": "CCTV-3", "embedUrl": "https://jakcctv.jakarta.go.id/Karet-Kuningan-001-MP-601141_3/embed.html?proto=hls", "sourceUrl": "https://jakcctv.jakarta.go.id/Karet-Kuningan-001-MP-601141_3/embed.html?proto=hls", "playback": { "kind": "hls", "url": "https://jakcctv.jakarta.go.id/Karet-Kuningan-001-MP-601141_3/index.m3u8", "embedUrl": "https://jakcctv.jakarta.go.id/Karet-Kuningan-001-MP-601141_3/embed.html?proto=hls", "corsCapture": "unknown", "checkedAt": null, "aiEligible": true }, "coordinates": { "lat": -6.211348178833958, "lng": 106.83067062651666, "source": "manual" }, "roadName": "Jl. H.R. Rasuna Said" },
+        { "id": "601141-cctv-4", "label": "CCTV-4", "embedUrl": "https://jakcctv.jakarta.go.id/Karet-Kuningan-001-MP-601141_4/embed.html?proto=hls", "sourceUrl": "https://jakcctv.jakarta.go.id/Karet-Kuningan-001-MP-601141_4/embed.html?proto=hls", "playback": { "kind": "hls", "url": "https://jakcctv.jakarta.go.id/Karet-Kuningan-001-MP-601141_4/index.m3u8", "embedUrl": "https://jakcctv.jakarta.go.id/Karet-Kuningan-001-MP-601141_4/embed.html?proto=hls", "corsCapture": "unknown", "checkedAt": null, "aiEligible": true }, "coordinates": { "lat": -6.211348178833958, "lng": 106.83067062651666, "source": "manual" }, "roadName": "Jl. H.R. Rasuna Said" }
       ], "sourceName": "Karet Kuningan 001 MP", "roadName": "Jl. H.R. Rasuna Said"
     },
     {
@@ -2046,10 +2046,10 @@
       "coordinates": { "lat": -6.233252357677423, "lng": 106.83183057770142, "source": "manual" },
       "searchText": "705057 kuningan timur 004 graha irama jl h r rasuna said setiabudi bali tower cctv 1 cctv 2 cctv 3 cctv 4",
       "channels": [
-        { "id": "705057-cctv-1", "label": "CCTV-1", "embedUrl": "https://cctv-jsc.balitower.co.id:8011/Kuningan-Timur-004-705057_1/embed.html?proto=hls", "sourceUrl": "https://cctv-jsc.balitower.co.id:8011/Kuningan-Timur-004-705057_1/embed.html?proto=hls", "playback": { "kind": "hls", "url": "https://cctv-jsc.balitower.co.id:8011/Kuningan-Timur-004-705057_1/index.m3u8", "embedUrl": "https://cctv-jsc.balitower.co.id:8011/Kuningan-Timur-004-705057_1/embed.html?proto=hls", "corsCapture": "unknown", "checkedAt": null, "aiEligible": true }, "coordinates": { "lat": -6.233252357677423, "lng": 106.83183057770142, "source": "manual" }, "roadName": "Jl. H.R. Rasuna Said" },
-        { "id": "705057-cctv-2", "label": "CCTV-2", "embedUrl": "https://cctv-jsc.balitower.co.id:8011/Kuningan-Timur-004-705057_2/embed.html?proto=hls", "sourceUrl": "https://cctv-jsc.balitower.co.id:8011/Kuningan-Timur-004-705057_2/embed.html?proto=hls", "playback": { "kind": "hls", "url": "https://cctv-jsc.balitower.co.id:8011/Kuningan-Timur-004-705057_2/index.m3u8", "embedUrl": "https://cctv-jsc.balitower.co.id:8011/Kuningan-Timur-004-705057_2/embed.html?proto=hls", "corsCapture": "unknown", "checkedAt": null, "aiEligible": true }, "coordinates": { "lat": -6.233252357677423, "lng": 106.83183057770142, "source": "manual" }, "roadName": "Jl. H.R. Rasuna Said" },
-        { "id": "705057-cctv-3", "label": "CCTV-3", "embedUrl": "https://cctv-jsc.balitower.co.id:8011/Kuningan-Timur-004-705057_3/embed.html?proto=hls", "sourceUrl": "https://cctv-jsc.balitower.co.id:8011/Kuningan-Timur-004-705057_3/embed.html?proto=hls", "playback": { "kind": "hls", "url": "https://cctv-jsc.balitower.co.id:8011/Kuningan-Timur-004-705057_3/index.m3u8", "embedUrl": "https://cctv-jsc.balitower.co.id:8011/Kuningan-Timur-004-705057_3/embed.html?proto=hls", "corsCapture": "unknown", "checkedAt": null, "aiEligible": true }, "coordinates": { "lat": -6.233252357677423, "lng": 106.83183057770142, "source": "manual" }, "roadName": "Jl. H.R. Rasuna Said" },
-        { "id": "705057-cctv-4", "label": "CCTV-4", "embedUrl": "https://cctv-jsc.balitower.co.id:8011/Kuningan-Timur-004-705057_4/embed.html?proto=hls", "sourceUrl": "https://cctv-jsc.balitower.co.id:8011/Kuningan-Timur-004-705057_4/embed.html?proto=hls", "playback": { "kind": "hls", "url": "https://cctv-jsc.balitower.co.id:8011/Kuningan-Timur-004-705057_4/index.m3u8", "embedUrl": "https://cctv-jsc.balitower.co.id:8011/Kuningan-Timur-004-705057_4/embed.html?proto=hls", "corsCapture": "unknown", "checkedAt": null, "aiEligible": true }, "coordinates": { "lat": -6.233252357677423, "lng": 106.83183057770142, "source": "manual" }, "roadName": "Jl. H.R. Rasuna Said" }
+        { "id": "705057-cctv-1", "label": "CCTV-1", "embedUrl": "https://jakcctv.jakarta.go.id/Kuningan-Timur-004-705057_1/embed.html?proto=hls", "sourceUrl": "https://jakcctv.jakarta.go.id/Kuningan-Timur-004-705057_1/embed.html?proto=hls", "playback": { "kind": "hls", "url": "https://jakcctv.jakarta.go.id/Kuningan-Timur-004-705057_1/index.m3u8", "embedUrl": "https://jakcctv.jakarta.go.id/Kuningan-Timur-004-705057_1/embed.html?proto=hls", "corsCapture": "unknown", "checkedAt": null, "aiEligible": true }, "coordinates": { "lat": -6.233252357677423, "lng": 106.83183057770142, "source": "manual" }, "roadName": "Jl. H.R. Rasuna Said" },
+        { "id": "705057-cctv-2", "label": "CCTV-2", "embedUrl": "https://jakcctv.jakarta.go.id/Kuningan-Timur-004-705057_2/embed.html?proto=hls", "sourceUrl": "https://jakcctv.jakarta.go.id/Kuningan-Timur-004-705057_2/embed.html?proto=hls", "playback": { "kind": "hls", "url": "https://jakcctv.jakarta.go.id/Kuningan-Timur-004-705057_2/index.m3u8", "embedUrl": "https://jakcctv.jakarta.go.id/Kuningan-Timur-004-705057_2/embed.html?proto=hls", "corsCapture": "unknown", "checkedAt": null, "aiEligible": true }, "coordinates": { "lat": -6.233252357677423, "lng": 106.83183057770142, "source": "manual" }, "roadName": "Jl. H.R. Rasuna Said" },
+        { "id": "705057-cctv-3", "label": "CCTV-3", "embedUrl": "https://jakcctv.jakarta.go.id/Kuningan-Timur-004-705057_3/embed.html?proto=hls", "sourceUrl": "https://jakcctv.jakarta.go.id/Kuningan-Timur-004-705057_3/embed.html?proto=hls", "playback": { "kind": "hls", "url": "https://jakcctv.jakarta.go.id/Kuningan-Timur-004-705057_3/index.m3u8", "embedUrl": "https://jakcctv.jakarta.go.id/Kuningan-Timur-004-705057_3/embed.html?proto=hls", "corsCapture": "unknown", "checkedAt": null, "aiEligible": true }, "coordinates": { "lat": -6.233252357677423, "lng": 106.83183057770142, "source": "manual" }, "roadName": "Jl. H.R. Rasuna Said" },
+        { "id": "705057-cctv-4", "label": "CCTV-4", "embedUrl": "https://jakcctv.jakarta.go.id/Kuningan-Timur-004-705057_4/embed.html?proto=hls", "sourceUrl": "https://jakcctv.jakarta.go.id/Kuningan-Timur-004-705057_4/embed.html?proto=hls", "playback": { "kind": "hls", "url": "https://jakcctv.jakarta.go.id/Kuningan-Timur-004-705057_4/index.m3u8", "embedUrl": "https://jakcctv.jakarta.go.id/Kuningan-Timur-004-705057_4/embed.html?proto=hls", "corsCapture": "unknown", "checkedAt": null, "aiEligible": true }, "coordinates": { "lat": -6.233252357677423, "lng": 106.83183057770142, "source": "manual" }, "roadName": "Jl. H.R. Rasuna Said" }
       ],
       "sourceName": "Kuningan Timur 004",
       "roadName": "Jl. H.R. Rasuna Said"
@@ -2067,12 +2067,73 @@
       "coordinates": { "lat": -6.22498908025149, "lng": 106.80476222104649, "source": "manual" },
       "searchText": "700047 gelora 009 gelora 004 jl pintu gelora 1 samping fx tanah abang bali tower cctv 2 cctv 3 cctv 4",
       "channels": [
-        { "id": "700047-cctv-2", "label": "CCTV-2", "embedUrl": "https://cctv-jsc.balitower.co.id:8011/Gelora-004-700047_2/embed.html?proto=hls", "sourceUrl": "https://cctv-jsc.balitower.co.id:8011/Gelora-004-700047_2/embed.html?proto=hls", "playback": { "kind": "hls", "url": "https://cctv-jsc.balitower.co.id:8011/Gelora-004-700047_2/index.m3u8", "embedUrl": "https://cctv-jsc.balitower.co.id:8011/Gelora-004-700047_2/embed.html?proto=hls", "corsCapture": "unknown", "checkedAt": null, "aiEligible": true }, "coordinates": { "lat": -6.22498908025149, "lng": 106.80476222104649, "source": "manual" }, "roadName": "Jl. Pintu Gelora 1" },
-        { "id": "700047-cctv-3", "label": "CCTV-3", "embedUrl": "https://cctv-jsc.balitower.co.id:8011/Gelora-004-700047_3/embed.html?proto=hls", "sourceUrl": "https://cctv-jsc.balitower.co.id:8011/Gelora-004-700047_3/embed.html?proto=hls", "playback": { "kind": "hls", "url": "https://cctv-jsc.balitower.co.id:8011/Gelora-004-700047_3/index.m3u8", "embedUrl": "https://cctv-jsc.balitower.co.id:8011/Gelora-004-700047_3/embed.html?proto=hls", "corsCapture": "unknown", "checkedAt": null, "aiEligible": true }, "coordinates": { "lat": -6.22498908025149, "lng": 106.80476222104649, "source": "manual" }, "roadName": "Jl. Pintu Gelora 1" },
-        { "id": "700047-cctv-4", "label": "CCTV-4", "embedUrl": "https://cctv-jsc.balitower.co.id:8011/Gelora-004-700047_4/embed.html?proto=hls", "sourceUrl": "https://cctv-jsc.balitower.co.id:8011/Gelora-004-700047_4/embed.html?proto=hls", "playback": { "kind": "hls", "url": "https://cctv-jsc.balitower.co.id:8011/Gelora-004-700047_4/index.m3u8", "embedUrl": "https://cctv-jsc.balitower.co.id:8011/Gelora-004-700047_4/embed.html?proto=hls", "corsCapture": "unknown", "checkedAt": null, "aiEligible": true }, "coordinates": { "lat": -6.22498908025149, "lng": 106.80476222104649, "source": "manual" }, "roadName": "Jl. Pintu Gelora 1" }
+        { "id": "700047-cctv-2", "label": "CCTV-2", "embedUrl": "https://jakcctv.jakarta.go.id/Gelora-004-700047_2/embed.html?proto=hls", "sourceUrl": "https://jakcctv.jakarta.go.id/Gelora-004-700047_2/embed.html?proto=hls", "playback": { "kind": "hls", "url": "https://jakcctv.jakarta.go.id/Gelora-004-700047_2/index.m3u8", "embedUrl": "https://jakcctv.jakarta.go.id/Gelora-004-700047_2/embed.html?proto=hls", "corsCapture": "unknown", "checkedAt": null, "aiEligible": true }, "coordinates": { "lat": -6.22498908025149, "lng": 106.80476222104649, "source": "manual" }, "roadName": "Jl. Pintu Gelora 1" },
+        { "id": "700047-cctv-3", "label": "CCTV-3", "embedUrl": "https://jakcctv.jakarta.go.id/Gelora-004-700047_3/embed.html?proto=hls", "sourceUrl": "https://jakcctv.jakarta.go.id/Gelora-004-700047_3/embed.html?proto=hls", "playback": { "kind": "hls", "url": "https://jakcctv.jakarta.go.id/Gelora-004-700047_3/index.m3u8", "embedUrl": "https://jakcctv.jakarta.go.id/Gelora-004-700047_3/embed.html?proto=hls", "corsCapture": "unknown", "checkedAt": null, "aiEligible": true }, "coordinates": { "lat": -6.22498908025149, "lng": 106.80476222104649, "source": "manual" }, "roadName": "Jl. Pintu Gelora 1" },
+        { "id": "700047-cctv-4", "label": "CCTV-4", "embedUrl": "https://jakcctv.jakarta.go.id/Gelora-004-700047_4/embed.html?proto=hls", "sourceUrl": "https://jakcctv.jakarta.go.id/Gelora-004-700047_4/embed.html?proto=hls", "playback": { "kind": "hls", "url": "https://jakcctv.jakarta.go.id/Gelora-004-700047_4/index.m3u8", "embedUrl": "https://jakcctv.jakarta.go.id/Gelora-004-700047_4/embed.html?proto=hls", "corsCapture": "unknown", "checkedAt": null, "aiEligible": true }, "coordinates": { "lat": -6.22498908025149, "lng": 106.80476222104649, "source": "manual" }, "roadName": "Jl. Pintu Gelora 1" }
       ],
       "sourceName": "Gelora 004",
       "roadName": "Jl. Pintu Gelora 1"
+    },
+    {
+      "id": "501968",
+      "name": "Simpang Jl. Nurdin Raya C01",
+      "normalizedName": "simpang jl nurdin raya c01",
+      "district": "Grogol Petamburan",
+      "areaCode": null,
+      "agency": "Bali Tower",
+      "provider": "Bali Tower",
+      "address": "Simpang Jl. Dr. Nurdin Raya dan Jl. Dr. Semeru I",
+      "catalogSource": "jakarta-public",
+      "coordinates": {
+        "lat": -6.15889,
+        "lng": 106.79367,
+        "source": "manual"
+      },
+      "searchText": "501968 simpang jl nurdin raya c01 grogol petamburan bali tower bali tower cctv 01 cctv 02 jl nurdin raya",
+      "channels": [
+        {
+          "id": "501968-cctv-01",
+          "label": "CCTV-01",
+          "embedUrl": "https://dki-jkt.balitower.co.id:7028/501968-Simpang-Jl-Nurdin-Raya-C01_CCTV-01/embed.html",
+          "sourceUrl": "https://dki-jkt.balitower.co.id:7028/501968-Simpang-Jl-Nurdin-Raya-C01_CCTV-01/embed.html",
+          "playback": {
+            "kind": "hls",
+            "url": "https://dki-jkt.balitower.co.id:7028/501968-Simpang-Jl-Nurdin-Raya-C01_CCTV-01/index.m3u8",
+            "embedUrl": "https://dki-jkt.balitower.co.id:7028/501968-Simpang-Jl-Nurdin-Raya-C01_CCTV-01/embed.html",
+            "corsCapture": "unknown",
+            "checkedAt": null,
+            "aiEligible": true
+          },
+          "coordinates": {
+            "lat": -6.15889,
+            "lng": 106.79367,
+            "source": "manual"
+          },
+          "roadName": "Jl. Nurdin Raya"
+        },
+        {
+          "id": "501968-cctv-02",
+          "label": "CCTV-02",
+          "embedUrl": "https://dki-jkt.balitower.co.id:7028/501968-Simpang-Jl-Nurdin-Raya-C01_CCTV-02/embed.html",
+          "sourceUrl": "https://dki-jkt.balitower.co.id:7028/501968-Simpang-Jl-Nurdin-Raya-C01_CCTV-02/embed.html",
+          "playback": {
+            "kind": "hls",
+            "url": "https://dki-jkt.balitower.co.id:7028/501968-Simpang-Jl-Nurdin-Raya-C01_CCTV-02/index.m3u8",
+            "embedUrl": "https://dki-jkt.balitower.co.id:7028/501968-Simpang-Jl-Nurdin-Raya-C01_CCTV-02/embed.html",
+            "corsCapture": "unknown",
+            "checkedAt": null,
+            "aiEligible": true
+          },
+          "coordinates": {
+            "lat": -6.15889,
+            "lng": 106.79367,
+            "source": "manual"
+          },
+          "roadName": "Jl. Nurdin Raya"
+        }
+      ],
+      "sourceName": "Simpang Jl Nurdin Raya C01",
+      "roadName": "Jl. Nurdin Raya"
     }
   ]
 }

@@ -107,16 +107,23 @@ function Focus({
   const map = useMap();
   useEffect(() => {
     if (!selected) return;
+    const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
     const coordinates =
       selected.channels.find((channel) => channel.id === selectedChannelId)
         ?.coordinates ?? selected.coordinates;
-    map.flyTo([coordinates.lat, coordinates.lng], Math.max(map.getZoom(), 15), {
-      duration: 0.5,
-    });
+    map.flyTo(
+      [coordinates.lat, coordinates.lng],
+      Math.max(map.getZoom(), 15),
+      { duration: reducedMotion ? 0 : 0.5 },
+    );
   }, [map, selected, selectedChannelId]);
   useEffect(() => {
-    if (userLocation)
-      map.flyTo([userLocation.lat, userLocation.lng], 14, { duration: 0.5 });
+    if (userLocation) {
+      const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+      map.flyTo([userLocation.lat, userLocation.lng], 14, {
+        duration: reducedMotion ? 0 : 0.5,
+      });
+    }
   }, [map, userLocation]);
   return null;
 }
@@ -150,28 +157,31 @@ function CameraPin({
       eventHandlers={{ click: () => onSelect(site, channels[0]?.id ?? null) }}
     >
       <Popup>
-        <div className="min-w-52">
-          <p className="font-semibold text-white">{site.name}</p>
-          <p className="mt-1 text-xs text-slate-400">
+        <div className="w-[250px] p-3">
+          <p className="text-[10px] font-bold uppercase tracking-[0.16em] text-[#b6643b]">
+            {hasDirectStream ? "Kamera publik" : "Lokasi referensi"}
+          </p>
+          <p className="mt-1 text-[15px] font-bold leading-tight text-[#17201f]">{site.name}</p>
+          <p className="mt-1 text-xs leading-relaxed text-[#6d7c76]">
             {site.address ?? site.district ?? "DKI Jakarta"}
           </p>
-          <div className="mt-2 flex gap-1">
-            <span className="rounded-full bg-sky-400/15 px-2 py-0.5 text-[10px] font-semibold text-sky-200">
+          <div className="mt-3 flex flex-wrap gap-1.5">
+            <span className="rounded-md bg-[#f1ede5] px-2 py-1 text-[10px] font-semibold text-[#52615d]">
               {hasDirectStream ? site.agency : "Lokasi referensi"}
             </span>
-            <span className="rounded-full bg-slate-700 px-2 py-0.5 text-[10px] text-slate-300">
+            <span className="rounded-md bg-[#edf5ef] px-2 py-1 text-[10px] font-semibold text-emerald-700">
               {hasDirectStream
                 ? `${channels.length} kamera di titik ini`
                 : "Tanpa stream direct"}
             </span>
           </div>
-          <div className="mt-3 grid gap-2">
+          <div className="mt-3 grid gap-2 border-t border-[#e6e0d6] pt-3">
             {channels.map((channel) => (
               <div key={channel.id}>
                 <button
                   key={channel.id}
                   onClick={() => onPreview(site, channel.id)}
-                  className="inline-flex min-h-9 items-center justify-center gap-1 rounded-md bg-sky-400 px-2 py-1.5 text-xs font-semibold text-slate-950"
+                  className="inline-flex min-h-11 w-full items-center justify-center gap-1 rounded-lg bg-[#17201f] px-2 py-1.5 text-xs font-semibold text-white hover:bg-[#30403d]"
                 >
                   <Video size={13} /> Buka {channel.label}
                 </button>
@@ -182,7 +192,7 @@ function CameraPin({
                     monitorIds.length >= 12
                   }
                   onClick={() => onAddToMonitor(channel.id)}
-                  className="mt-1 min-h-11 w-full rounded-lg border border-sky-400 px-2 text-xs text-sky-200 disabled:opacity-50"
+                  className="mt-1 min-h-11 w-full rounded-lg border border-[#d8d1c5] bg-[#fbfaf7] px-2 text-xs font-semibold text-[#97512f] hover:bg-[#f1ede5] disabled:opacity-50"
                 >
                   {monitorIds.includes(channel.id)
                     ? `Monitor #${monitorIds.indexOf(channel.id) + 1}`
@@ -218,6 +228,8 @@ export function CameraMap({
   userLocation: { lat: number; lng: number } | null;
   streamHealth: Record<string, StreamHealth>;
 }) {
+  const [tileError, setTileError] = useState(false);
+  const [tileAttempt, setTileAttempt] = useState(0);
   const [viewport, setViewport] = useState<[number, number, number, number]>([
     106.65, -6.4, 107.05, -6.05,
   ]);
@@ -280,13 +292,17 @@ export function CameraMap({
       zoomControl={false}
     >
       <TileLayer
-        key={layout}
+        key={`${layout}-${tileAttempt}`}
         maxNativeZoom={20}
         maxZoom={21}
         keepBuffer={4}
         updateWhenZooming={false}
         attribution='&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors &copy; <a href="https://carto.com/attributions">CARTO</a>'
         url={mapLayouts[layout].url}
+        eventHandlers={{
+          load: () => setTileError(false),
+          tileerror: () => setTileError(true),
+        }}
       />
       <Viewport
         onChange={(bounds, value) => {
@@ -299,8 +315,8 @@ export function CameraMap({
         selectedChannelId={selectedChannelId}
         userLocation={userLocation}
       />
-      <div className="leaflet-top leaflet-right mt-3 mr-3">
-        <div className="leaflet-control rounded-xl border border-slate-300 bg-white/95 p-2 shadow-lg backdrop-blur">
+      <div className="leaflet-top leaflet-right map-layout-control mt-3 mr-3">
+        <div className="leaflet-control rounded-xl border border-slate-300 bg-white/95 p-2 shadow-lg">
           <div className="flex items-center gap-1.5 px-1 pb-2 text-xs font-semibold text-slate-700">
             <Layers size={14} /> Tampilan peta
           </div>
@@ -309,7 +325,7 @@ export function CameraMap({
               <button
                 key={value}
                 onClick={() => chooseLayout(value)}
-                className={`rounded-lg px-2 py-1.5 text-xs font-medium ${layout === value ? "bg-sky-500 text-white" : "text-slate-600 hover:bg-slate-100"}`}
+                className={`min-h-11 rounded-lg px-2 py-1.5 text-xs font-medium ${layout === value ? "bg-sky-500 text-white" : "text-slate-600 hover:bg-slate-100"}`}
               >
                 {mapLayouts[value].label}
               </button>
@@ -368,10 +384,12 @@ export function CameraMap({
                 icon={clusterIcon(properties.point_count)}
               >
                 <Popup>
-                  <p className="font-semibold text-white">
+                  <div className="w-[250px] p-3">
+                  <p className="text-[15px] font-bold text-[#17201f]">
                     {members.length} titik kamera berdekatan
                   </p>
-                  <div className="max-h-64 overflow-y-auto">
+                  <p className="mt-1 text-xs text-[#6d7c76]">Pilih lokasi untuk membuka siaran.</p>
+                  <div className="mt-2 max-h-64 overflow-y-auto border-t border-[#e6e0d6]">
                     {members.map(({ properties: member }) => {
                       const channels = member.site.channels.filter((channel) =>
                         member.channelIds.includes(channel.id),
@@ -382,10 +400,10 @@ export function CameraMap({
                           onClick={() =>
                             onPreview(member.site, channels[0]?.id ?? null)
                           }
-                          className="block min-h-11 w-full border-b border-slate-700 py-2 text-left text-sm text-sky-200 hover:text-white"
+                          className="block min-h-11 w-full border-b border-[#e6e0d6] py-2 text-left text-sm font-semibold text-[#97512f] hover:text-[#17201f]"
                         >
                           {member.site.name}
-                          <span className="block text-xs text-slate-400">
+                          <span className="block text-xs font-normal text-[#6d7c76]">
                             {channels
                               .map((channel) => channel.label)
                               .join(", ")}{" "}
@@ -394,6 +412,7 @@ export function CameraMap({
                         </button>
                       );
                     })}
+                  </div>
                   </div>
                 </Popup>
               </Marker>
@@ -443,6 +462,24 @@ export function CameraMap({
           />
         );
       })}
+      {tileError && (
+        <div
+          className="absolute inset-x-3 bottom-3 z-[1000] flex flex-wrap items-center justify-between gap-3 rounded-xl border border-amber-300/60 bg-slate-950/95 p-3 text-sm text-slate-100 shadow-xl"
+          role="alert"
+        >
+          <span>Peta tidak dapat memuat beberapa ubin.</span>
+          <button
+            type="button"
+            className="min-h-11 rounded-lg bg-jakarta-orange px-3 font-semibold text-slate-950"
+            onClick={() => {
+              setTileError(false);
+              setTileAttempt((value) => value + 1);
+            }}
+          >
+            Coba lagi
+          </button>
+        </div>
+      )}
     </MapContainer>
   );
 }

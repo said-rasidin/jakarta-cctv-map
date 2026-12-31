@@ -62,13 +62,13 @@ function parseRawChannels(html: string): RawChannel[] {
     const url = new URL(embedUrl);
     if (
       url.protocol !== "https:" ||
-      !["dki-jkt.balitower.co.id", "cctv-jsc.balitower.co.id"].includes(
+      !["dki-jkt.balitower.co.id", "jakcctv.jakarta.go.id"].includes(
         url.hostname,
       )
     )
       return;
     const pathToken = url.pathname.split("/").filter(Boolean)[0] ?? "";
-    const idMatch = pathToken.match(/^(\d{5,})_|-(\d{5,})_/);
+    const idMatch = pathToken.match(/^(\d{5,})[_-]|-(\d{5,})_/);
     const id = idMatch?.[1] ?? idMatch?.[2] ?? normalizeText(siteName);
     const areaCode = pathToken.match(/_(JK[PBST])_/)?.[1] ?? null;
     channels.push({

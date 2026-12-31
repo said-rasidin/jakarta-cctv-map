@@ -12,7 +12,19 @@ export function CameraPreview({ url, title }: { url: string; title: string }) {
   }, []);
   return (
     <div className="relative h-full w-full bg-slate-800">
-      {state !== "failed" && (
+      {state !== "failed" && url.endsWith(".mp4") && (
+        <video
+          src={url}
+          aria-label={`Pratinjau ${title}`}
+          muted
+          playsInline
+          preload="auto"
+          className={`h-full w-full object-contain ${state === "ready" ? "" : "invisible"}`}
+          onLoadedData={() => setState("ready")}
+          onError={() => setState("failed")}
+        />
+      )}
+      {state !== "failed" && !url.endsWith(".mp4") && (
         // Public snapshots are fetched directly; do not proxy camera image traffic through Vercel.
         // eslint-disable-next-line @next/next/no-img-element
         <img

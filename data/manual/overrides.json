@@ -549,5 +549,21 @@
         "lng": 106.80694121615903
       }
     }
+  },
+  "501968": {
+    "lat": -6.15889,
+    "lng": 106.79367,
+    "district": "Grogol Petamburan",
+    "address": "Simpang Jl. Dr. Nurdin Raya dan Jl. Dr. Semeru I",
+    "channels": {
+      "CCTV-01": {
+        "lat": -6.15889,
+        "lng": 106.79367
+      },
+      "CCTV-02": {
+        "lat": -6.15889,
+        "lng": 106.79367
+      }
+    }
   }
 }

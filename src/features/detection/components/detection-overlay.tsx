@@ -51,7 +51,7 @@ export function DetectionOverlay({ video, eligible, generationKey, controlsTarge
     let cancelled = false;
     fetch("/models/yolo26n/catalog.json", { cache: "no-cache" })
       .then(async (response) => {
-        if (!response.ok) throw new Error("Model YOLO belum dipasang. Lihat public/models/README.md.");
+        if (!response.ok) throw new Error("Analitik AI belum tersedia untuk siaran ini.");
         const value: unknown = await response.json();
         if (!isModelCatalog(value)) throw new Error("Katalog model AI tidak valid");
         if (cancelled) return;
@@ -61,7 +61,7 @@ export function DetectionOverlay({ video, eligible, generationKey, controlsTarge
         setSelectedPrecision(selected.manifest.precision);
       })
       .catch((error) => {
-        if (!cancelled) setStatus(error instanceof Error ? error.message : "Katalog model gagal dimuat");
+        if (!cancelled) setStatus(error instanceof Error ? error.message : "Analitik AI belum tersedia untuk siaran ini.");
       });
     return () => { cancelled = true; };
   }, []);

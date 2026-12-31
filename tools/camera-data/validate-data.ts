@@ -25,7 +25,7 @@ for (const site of value.sites) {
     if (channel.embedUrl === null)
       throw new Error(`${channel.id} is missing a direct public stream URL.`);
     const host = new URL(channel.embedUrl).hostname;
-    if (!["dki-jkt.balitower.co.id", "cctv-jsc.balitower.co.id"].includes(host))
+    if (!["dki-jkt.balitower.co.id", "jakcctv.jakarta.go.id"].includes(host))
       throw new Error(`${channel.id} uses an unapproved stream host.`);
     if (
       channel.playback.kind !== "hls" ||
@@ -42,7 +42,7 @@ for (const site of value.sites) {
     )
       throw new Error(`${channel.id} has an invalid HLS URL.`);
     if (
-      !["dki-jkt.balitower.co.id", "cctv-jsc.balitower.co.id"].includes(
+      !["dki-jkt.balitower.co.id", "jakcctv.jakarta.go.id"].includes(
         playbackUrl.hostname,
       )
     )
